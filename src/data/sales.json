@@ -1,1 +1,2496 @@
-{"event": {"title": "Product Sales", "area": "Nightcap", "manager": "Michael Scott", "site": "Luna Springs", "dateSelection": "09/05/2026 - 09/05/2026", "eventId": "luna-springs-2026-09-05", "eventName": "Luna Springs \u00b7 Nightcap", "eventDate": "2026-05-09", "sourceFile": "product-sales-cru2-09.xlsx", "weather": ""}, "totals": {"productCount": 97, "lineItemCount": 143, "quantitySold": 19783.0, "netValueOfSales": 78055.54, "grossSales": 94430.07, "discount": 64.38}, "products": [{"id": "buffalo-fries", "productName": "Buffalo Fries", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 12.0, "netValueOfSales": 99.98, "grossSales": 120.0, "discount": 0.0, "valueOfSales": 120.0, "tax": 20.02, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 12.0, "netValueOfSales": 99.98}], "avgNetPerUnit": 8.33}, {"id": "buffalo-munchbox", "productName": "Buffalo Munchbox", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 5.0, "netValueOfSales": 62.5, "grossSales": 75.0, "discount": 0.0, "valueOfSales": 75.0, "tax": 12.5, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 5.0, "netValueOfSales": 62.5}], "avgNetPerUnit": 12.5}, {"id": "cheese-bacon-fri", "productName": "Cheese Bacon Fri", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 32.0, "netValueOfSales": 262.43, "grossSales": 320.0, "discount": 5.0, "valueOfSales": 315.0, "tax": 52.57, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 32.0, "netValueOfSales": 262.43}], "avgNetPerUnit": 8.2}, {"id": "chicken-chips", "productName": "Chicken & Chips", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 13.0, "netValueOfSales": 130.0, "grossSales": 156.0, "discount": 0.0, "valueOfSales": 156.0, "tax": 26.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 13.0, "netValueOfSales": 130.0}], "avgNetPerUnit": 10.0}, {"id": "garlic-parma-fri", "productName": "Garlic Parma Fri", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 16.0, "netValueOfSales": 133.28, "grossSales": 160.0, "discount": 0.0, "valueOfSales": 160.0, "tax": 26.72, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 16.0, "netValueOfSales": 133.28}], "avgNetPerUnit": 8.33}, {"id": "margarita-pizza", "productName": "Margarita Pizza", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 39.0, "netValueOfSales": 336.87, "grossSales": 409.5, "discount": 5.25, "valueOfSales": 404.25, "tax": 67.38, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 39.0, "netValueOfSales": 336.87}], "avgNetPerUnit": 8.64}, {"id": "oriental-munchbo", "productName": "Oriental Munchbo", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 18.0, "netValueOfSales": 225.0, "grossSales": 270.0, "discount": 0.0, "valueOfSales": 270.0, "tax": 45.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 18.0, "netValueOfSales": 225.0}], "avgNetPerUnit": 12.5}, {"id": "parma-chick-pizz", "productName": "Parma Chick Pizz", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 1.0, "netValueOfSales": 10.42, "grossSales": 12.5, "discount": 0.0, "valueOfSales": 12.5, "tax": 2.08, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 10.42}], "avgNetPerUnit": 10.42}, {"id": "pepperoni-pizza", "productName": "Pepperoni Pizza", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 26.0, "netValueOfSales": 260.0, "grossSales": 312.0, "discount": 0.0, "valueOfSales": 312.0, "tax": 52.01, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 26.0, "netValueOfSales": 260.0}], "avgNetPerUnit": 10.0}, {"id": "plain-fries", "productName": "Plain Fries", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 45.0, "netValueOfSales": 243.86, "grossSales": 292.5, "discount": 0.0, "valueOfSales": 292.5, "tax": 48.64, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 45.0, "netValueOfSales": 243.86}], "avgNetPerUnit": 5.42}, {"id": "wray-jerk-munc", "productName": "Wray & Jerk Munc", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 1.0, "netValueOfSales": 12.5, "grossSales": 15.0, "discount": 0.0, "valueOfSales": 15.0, "tax": 2.5, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 12.5}], "avgNetPerUnit": 12.5}, {"id": "wray-jerk-fries", "productName": "Wray Jerk Fries", "division": "Food", "category": "Food Dishes", "subCategory": "Food Mains", "quantitySold": 14.0, "netValueOfSales": 116.63, "grossSales": 140.0, "discount": 0.0, "valueOfSales": 140.0, "tax": 23.37, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 14.0, "netValueOfSales": 116.63}], "avgNetPerUnit": 8.33}, {"id": "guinness-2-4-10", "productName": "Guinness 2-4-\u00a310", "division": "Other", "category": "Other Misc", "subCategory": "Trigger Buttons", "quantitySold": 1.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "paddle-shots", "productName": "Paddle Shots", "division": "Other", "category": "Other Misc", "subCategory": "Trigger Buttons", "quantitySold": 49.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 49.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "aspall-draught", "productName": "Aspall Draught", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Draught", "quantitySold": 82.0, "netValueOfSales": 519.57, "grossSales": 623.5, "discount": 0.0, "valueOfSales": 623.5, "tax": 103.93, "promotion": 0.0, "portions": [{"portion": "Half", "quantitySold": 7.0, "netValueOfSales": 23.33}, {"portion": "Standard", "quantitySold": 75.0, "netValueOfSales": 496.24}], "avgNetPerUnit": 6.34}, {"id": "felt-peach-draug", "productName": "Felt Peach Draug", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Draught", "quantitySold": 12.0, "netValueOfSales": 72.51, "grossSales": 87.0, "discount": 0.0, "valueOfSales": 87.0, "tax": 14.49, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 12.0, "netValueOfSales": 72.51}], "avgNetPerUnit": 6.04}, {"id": "guinness-draught", "productName": "Guinness Draught", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Draught", "quantitySold": 18.0, "netValueOfSales": 98.75, "grossSales": 122.5, "discount": 0.0, "valueOfSales": 118.5, "tax": 19.75, "promotion": 4.0, "portions": [{"portion": "Half", "quantitySold": 1.0, "netValueOfSales": 2.92}, {"portion": "Standard", "quantitySold": 17.0, "netValueOfSales": 95.83}], "avgNetPerUnit": 5.49}, {"id": "madri-draught", "productName": "Madri Draught", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Draught", "quantitySold": 385.0, "netValueOfSales": 2512.63, "grossSales": 3015.0, "discount": 0.0, "valueOfSales": 3015.0, "tax": 502.37, "promotion": 0.0, "portions": [{"portion": "Half", "quantitySold": 8.0, "netValueOfSales": 26.67}, {"portion": "Standard", "quantitySold": 377.0, "netValueOfSales": 2485.96}], "avgNetPerUnit": 6.53}, {"id": "buzzballs", "productName": "Buzzballs", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 426.0, "netValueOfSales": 3905.07, "grossSales": 4686.0, "discount": 0.0, "valueOfSales": 4686.0, "tax": 780.93, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 426.0, "netValueOfSales": 3905.07}], "avgNetPerUnit": 9.17}, {"id": "hooch-blue", "productName": "Hooch Blue", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 368.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 368.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "hooch-can", "productName": "Hooch Can", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 993.0, "netValueOfSales": 6620.14, "grossSales": 7944.0, "discount": 0.0, "valueOfSales": 7944.0, "tax": 1323.86, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 993.0, "netValueOfSales": 6620.14}], "avgNetPerUnit": 6.67}, {"id": "hooch-cherry", "productName": "Hooch Cherry", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 222.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 222.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "hooch-pink", "productName": "Hooch Pink", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 285.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 285.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "hooch-yellow", "productName": "Hooch Yellow", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 118.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 118.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "madri-non-alc", "productName": "Madri Non-Alc", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 8.0, "netValueOfSales": 43.33, "grossSales": 52.0, "discount": 0.0, "valueOfSales": 52.0, "tax": 8.67, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 8.0, "netValueOfSales": 43.33}], "avgNetPerUnit": 5.42}, {"id": "passion-fruit-ma", "productName": "Passion Fruit Ma", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 250.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 250.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "rek-strawb-33cl", "productName": "Rek Strawb 33cl", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 514.0, "netValueOfSales": 2998.21, "grossSales": 3598.0, "discount": 0.0, "valueOfSales": 3598.0, "tax": 599.79, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 514.0, "netValueOfSales": 2998.21}], "avgNetPerUnit": 5.83}, {"id": "tequila-rita", "productName": "Tequila Rita", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 176.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 176.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "vk-blue-can", "productName": "VK Blue Can", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 23.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 23.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "vk-can", "productName": "VK Can", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 29.0, "netValueOfSales": 193.34, "grossSales": 232.0, "discount": 0.0, "valueOfSales": 232.0, "tax": 38.66, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 29.0, "netValueOfSales": 193.34}], "avgNetPerUnit": 6.67}, {"id": "vk-ice-can", "productName": "VK Ice Can", "division": "Wet", "category": "Beer/Cider", "subCategory": "Beer/Cider Packaged", "quantitySold": 6.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 6.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "amaretto", "productName": "Amaretto", "division": "Wet", "category": "Liqueur/Fortified", "subCategory": "Spirits Liqueurs", "quantitySold": 115.0, "netValueOfSales": 1094.56, "grossSales": 1313.5, "discount": 0.0, "valueOfSales": 1313.5, "tax": 218.94, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 84.0, "netValueOfSales": 874.99}, {"portion": "Standard", "quantitySold": 31.0, "netValueOfSales": 219.57}], "avgNetPerUnit": 9.52}, {"id": "archers", "productName": "Archers", "division": "Wet", "category": "Liqueur/Fortified", "subCategory": "Spirits Liqueurs", "quantitySold": 40.0, "netValueOfSales": 346.65, "grossSales": 416.0, "discount": 0.0, "valueOfSales": 416.0, "tax": 69.35, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 19.0, "netValueOfSales": 197.92}, {"portion": "Standard", "quantitySold": 21.0, "netValueOfSales": 148.74}], "avgNetPerUnit": 8.67}, {"id": "malibu", "productName": "Malibu", "division": "Wet", "category": "Liqueur/Fortified", "subCategory": "Spirits Liqueurs", "quantitySold": 314.0, "netValueOfSales": 2965.54, "grossSales": 3565.0, "discount": 6.25, "valueOfSales": 3558.75, "tax": 593.21, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 224.0, "netValueOfSales": 2328.1}, {"portion": "Standard", "quantitySold": 90.0, "netValueOfSales": 637.44}], "avgNetPerUnit": 9.44}, {"id": "southern-comfort", "productName": "Southern Comfort", "division": "Wet", "category": "Liqueur/Fortified", "subCategory": "Spirits Liqueurs", "quantitySold": 28.0, "netValueOfSales": 271.65, "grossSales": 326.0, "discount": 0.0, "valueOfSales": 326.0, "tax": 54.35, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 22.0, "netValueOfSales": 229.16}, {"portion": "Standard", "quantitySold": 6.0, "netValueOfSales": 42.49}], "avgNetPerUnit": 9.7}, {"id": "jagerbomb", "productName": "Jagerbomb", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Bomb", "quantitySold": 171.0, "netValueOfSales": 1068.75, "grossSales": 1282.5, "discount": 0.0, "valueOfSales": 1282.5, "tax": 213.75, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 171.0, "netValueOfSales": 1068.75}], "avgNetPerUnit": 6.25}, {"id": "baby-guinness", "productName": "Baby Guinness", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Shooters", "quantitySold": 2.0, "netValueOfSales": 12.0, "grossSales": 14.4, "discount": 0.0, "valueOfSales": 14.4, "tax": 2.4, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 2.0, "netValueOfSales": 12.0}], "avgNetPerUnit": 6.0}, {"id": "jagermeister", "productName": "Jagermeister", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Spirit Shots", "quantitySold": 102.0, "netValueOfSales": 406.22, "grossSales": 632.4, "discount": 0.0, "valueOfSales": 487.49, "tax": 81.27, "promotion": 144.91, "portions": [{"portion": "Standard", "quantitySold": 102.0, "netValueOfSales": 406.22}], "avgNetPerUnit": 3.98}, {"id": "limoncello", "productName": "Limoncello", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Spirit Shots", "quantitySold": 13.0, "netValueOfSales": 47.08, "grossSales": 84.5, "discount": 0.0, "valueOfSales": 56.5, "tax": 9.42, "promotion": 28.0, "portions": [{"portion": "Standard", "quantitySold": 13.0, "netValueOfSales": 47.08}], "avgNetPerUnit": 3.62}, {"id": "sambuca-black", "productName": "Sambuca Black", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Spirit Shots", "quantitySold": 8.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 8.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "sambuca-w-b", "productName": "Sambuca W/B", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Spirit Shots", "quantitySold": 64.0, "netValueOfSales": 300.0, "grossSales": 416.0, "discount": 0.0, "valueOfSales": 360.0, "tax": 60.0, "promotion": 56.0, "portions": [{"portion": "Standard", "quantitySold": 64.0, "netValueOfSales": 300.0}], "avgNetPerUnit": 4.69}, {"id": "sambuca-white", "productName": "Sambuca White", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Spirit Shots", "quantitySold": 56.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Packages", "quantitySold": 56.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "tequila-rose", "productName": "Tequila Rose", "division": "Wet", "category": "Shooters/Bombs", "subCategory": "Spirit Shots", "quantitySold": 209.0, "netValueOfSales": 885.56, "grossSales": 1358.5, "discount": 0.0, "valueOfSales": 1062.71, "tax": 177.15, "promotion": 295.79, "portions": [{"portion": "Standard", "quantitySold": 209.0, "netValueOfSales": 885.56}], "avgNetPerUnit": 4.24}, {"id": "apple-juice", "productName": "Apple Juice", "division": "Wet", "category": "Softs", "subCategory": "Softs Juice", "quantitySold": 98.0, "netValueOfSales": 54.17, "grossSales": 65.0, "discount": 0.0, "valueOfSales": 65.0, "tax": 10.83, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 72.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 26.0, "netValueOfSales": 54.17}], "avgNetPerUnit": 0.55}, {"id": "cranberry-juice", "productName": "Cranberry Juice", "division": "Wet", "category": "Softs", "subCategory": "Softs Juice", "quantitySold": 62.0, "netValueOfSales": 2.08, "grossSales": 2.5, "discount": 0.0, "valueOfSales": 2.5, "tax": 0.42, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 61.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 2.08}], "avgNetPerUnit": 0.03}, {"id": "orange-juice", "productName": "Orange Juice", "division": "Wet", "category": "Softs", "subCategory": "Softs Juice", "quantitySold": 223.0, "netValueOfSales": 37.5, "grossSales": 45.0, "discount": 0.0, "valueOfSales": 45.0, "tax": 7.5, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 205.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 18.0, "netValueOfSales": 37.5}], "avgNetPerUnit": 0.17}, {"id": "pineapple-juice", "productName": "Pineapple Juice", "division": "Wet", "category": "Softs", "subCategory": "Softs Juice", "quantitySold": 193.0, "netValueOfSales": 29.17, "grossSales": 35.0, "discount": 0.0, "valueOfSales": 35.0, "tax": 5.83, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 179.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 14.0, "netValueOfSales": 29.17}], "avgNetPerUnit": 0.15}, {"id": "coca-cola-pet", "productName": "Coca Cola PET", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 185.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 185.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "ginger-ale", "productName": "Ginger Ale", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 2.0, "netValueOfSales": 4.16, "grossSales": 5.0, "discount": 0.0, "valueOfSales": 5.0, "tax": 0.84, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 2.0, "netValueOfSales": 4.16}], "avgNetPerUnit": 2.08}, {"id": "lime-cord-lemond", "productName": "Lime Cord Lemond", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 13.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 13.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "lime-cord-soda", "productName": "Lime Cord Soda", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 65.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 65.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "mixer-dash", "productName": "Mixer Dash", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 832.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 450.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 382.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "red-bull", "productName": "Red Bull", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 1123.0, "netValueOfSales": 1877.7, "grossSales": 2256.0, "discount": 2.75, "valueOfSales": 2253.25, "tax": 375.55, "promotion": 0.0, "portions": [{"portion": "100ml", "quantitySold": 155.0, "netValueOfSales": 0.0}, {"portion": "Dash", "quantitySold": 840.0, "netValueOfSales": 1399.57}, {"portion": "Standard", "quantitySold": 128.0, "netValueOfSales": 478.13}], "avgNetPerUnit": 1.67}, {"id": "red-bull-can", "productName": "Red Bull Can", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 181.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 181.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "red-bull-peach", "productName": "Red Bull Peach", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 6.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 6.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "red-bull-sugar-f", "productName": "Red Bull Sugar F", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 112.0, "netValueOfSales": 230.84, "grossSales": 277.0, "discount": 0.0, "valueOfSales": 277.0, "tax": 46.16, "promotion": 0.0, "portions": [{"portion": "100ml", "quantitySold": 16.0, "netValueOfSales": 0.0}, {"portion": "Dash", "quantitySold": 62.0, "netValueOfSales": 103.33}, {"portion": "Standard", "quantitySold": 34.0, "netValueOfSales": 127.51}], "avgNetPerUnit": 2.06}, {"id": "red-bull-tropica", "productName": "Red Bull Tropica", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 32.0, "netValueOfSales": 82.5, "grossSales": 99.0, "discount": 0.0, "valueOfSales": 99.0, "tax": 16.5, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 18.0, "netValueOfSales": 30.0}, {"portion": "Standard", "quantitySold": 14.0, "netValueOfSales": 52.5}], "avgNetPerUnit": 2.58}, {"id": "red-bull-waterme", "productName": "Red Bull Waterme", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 14.0, "netValueOfSales": 33.75, "grossSales": 40.5, "discount": 0.0, "valueOfSales": 40.5, "tax": 6.75, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 9.0, "netValueOfSales": 15.0}, {"portion": "Standard", "quantitySold": 5.0, "netValueOfSales": 18.75}], "avgNetPerUnit": 2.41}, {"id": "sch-lemonade-pet", "productName": "Sch Lemonade PET", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 91.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 91.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "small-spark-plas", "productName": "Small Spark Plas", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 1.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "small-sparklingw", "productName": "Small SparklingW", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 1.0, "netValueOfSales": 3.33, "grossSales": 4.0, "discount": 0.0, "valueOfSales": 4.0, "tax": 0.67, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 3.33}], "avgNetPerUnit": 3.33}, {"id": "small-still-plas", "productName": "Small Still Plas", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 1442.0, "netValueOfSales": 4637.75, "grossSales": 5565.5, "discount": 0.0, "valueOfSales": 5565.5, "tax": 927.75, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1442.0, "netValueOfSales": 4637.75}], "avgNetPerUnit": 3.22}, {"id": "small-still-wate", "productName": "Small Still Wate", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 69.0, "netValueOfSales": 229.97, "grossSales": 276.0, "discount": 0.0, "valueOfSales": 276.0, "tax": 46.03, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 69.0, "netValueOfSales": 229.97}], "avgNetPerUnit": 3.33}, {"id": "upsell-dash", "productName": "Upsell Dash", "division": "Wet", "category": "Softs", "subCategory": "Softs Packaged", "quantitySold": 935.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 575.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 360.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "blackcurrant-sod", "productName": "Blackcurrant Sod", "division": "Wet", "category": "Softs", "subCategory": "Softs Postmix", "quantitySold": 2.0, "netValueOfSales": 2.5, "grossSales": 3.0, "discount": 0.0, "valueOfSales": 3.0, "tax": 0.5, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 2.0, "netValueOfSales": 2.5}], "avgNetPerUnit": 1.25}, {"id": "pm-lemonade", "productName": "PM Lemonade", "division": "Wet", "category": "Softs", "subCategory": "Softs Postmix", "quantitySold": 1074.0, "netValueOfSales": 160.42, "grossSales": 192.5, "discount": 0.0, "valueOfSales": 192.5, "tax": 32.08, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 997.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 77.0, "netValueOfSales": 160.42}], "avgNetPerUnit": 0.15}, {"id": "pm-pepsi", "productName": "PM Pepsi", "division": "Wet", "category": "Softs", "subCategory": "Softs Postmix", "quantitySold": 1185.0, "netValueOfSales": 229.16, "grossSales": 275.0, "discount": 0.0, "valueOfSales": 275.0, "tax": 45.84, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 1075.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 110.0, "netValueOfSales": 229.16}], "avgNetPerUnit": 0.19}, {"id": "pm-pepsi-diet", "productName": "PM Pepsi Diet", "division": "Wet", "category": "Softs", "subCategory": "Softs Postmix", "quantitySold": 86.0, "netValueOfSales": 18.75, "grossSales": 22.5, "discount": 0.0, "valueOfSales": 22.5, "tax": 3.75, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 77.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 9.0, "netValueOfSales": 18.75}], "avgNetPerUnit": 0.22}, {"id": "pm-tonic", "productName": "PM Tonic", "division": "Wet", "category": "Softs", "subCategory": "Softs Postmix", "quantitySold": 9.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Dash", "quantitySold": 9.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "post-mix-dash", "productName": "Post Mix Dash", "division": "Wet", "category": "Softs", "subCategory": "Softs Postmix", "quantitySold": 2204.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 1320.0, "netValueOfSales": 0.0}, {"portion": "Standard", "quantitySold": 884.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "olmeca-altos-bla", "productName": "Olmeca Altos Bla", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Agave", "quantitySold": 89.0, "netValueOfSales": 593.75, "grossSales": 868.5, "discount": 0.0, "valueOfSales": 712.5, "tax": 118.75, "promotion": 156.0, "portions": [{"portion": "Double", "quantitySold": 28.0, "netValueOfSales": 291.68}, {"portion": "Standard", "quantitySold": 61.0, "netValueOfSales": 302.07}], "avgNetPerUnit": 6.67}, {"id": "olmeca-bl-shot", "productName": "Olmeca Bl Shot", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Agave", "quantitySold": 19.0, "netValueOfSales": 91.25, "grossSales": 123.5, "discount": 0.0, "valueOfSales": 109.5, "tax": 18.25, "promotion": 14.0, "portions": [{"portion": "Standard", "quantitySold": 19.0, "netValueOfSales": 91.25}], "avgNetPerUnit": 4.8}, {"id": "beefeater", "productName": "Beefeater", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Gin", "quantitySold": 16.0, "netValueOfSales": 143.32, "grossSales": 172.0, "discount": 0.0, "valueOfSales": 172.0, "tax": 28.68, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 9.0, "netValueOfSales": 93.74}, {"portion": "Standard", "quantitySold": 7.0, "netValueOfSales": 49.58}], "avgNetPerUnit": 8.96}, {"id": "beefeater-pink", "productName": "Beefeater Pink", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Gin", "quantitySold": 91.0, "netValueOfSales": 851.26, "grossSales": 1021.5, "discount": 0.0, "valueOfSales": 1021.5, "tax": 170.24, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 62.0, "netValueOfSales": 645.84}, {"portion": "Standard", "quantitySold": 29.0, "netValueOfSales": 205.41}], "avgNetPerUnit": 9.35}, {"id": "martell-vs", "productName": "Martell VS", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Other", "quantitySold": 225.0, "netValueOfSales": 2345.81, "grossSales": 2815.0, "discount": 0.0, "valueOfSales": 2815.0, "tax": 469.19, "promotion": 0.0, "portions": [{"portion": "Bottle", "quantitySold": 1.0, "netValueOfSales": 129.17}, {"portion": "Double", "quantitySold": 189.0, "netValueOfSales": 1968.74}, {"portion": "Standard", "quantitySold": 35.0, "netValueOfSales": 247.91}], "avgNetPerUnit": 10.43}, {"id": "havana-3yr", "productName": "Havana 3yr", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Rum", "quantitySold": 48.0, "netValueOfSales": 443.31, "grossSales": 532.0, "discount": 0.0, "valueOfSales": 532.0, "tax": 88.69, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 31.0, "netValueOfSales": 322.91}, {"portion": "Standard", "quantitySold": 17.0, "netValueOfSales": 120.41}], "avgNetPerUnit": 9.24}, {"id": "havana-spiced", "productName": "Havana Spiced", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Rum", "quantitySold": 318.0, "netValueOfSales": 3163.8, "grossSales": 3796.5, "discount": 0.0, "valueOfSales": 3796.5, "tax": 632.7, "promotion": 0.0, "portions": [{"portion": "Bottle", "quantitySold": 1.0, "netValueOfSales": 125.0}, {"portion": "Double", "quantitySold": 238.0, "netValueOfSales": 2479.17}, {"portion": "Standard", "quantitySold": 79.0, "netValueOfSales": 559.62}], "avgNetPerUnit": 9.95}, {"id": "kraken", "productName": "Kraken", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Rum", "quantitySold": 14.0, "netValueOfSales": 139.18, "grossSales": 167.0, "discount": 0.0, "valueOfSales": 167.0, "tax": 27.82, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 12.0, "netValueOfSales": 125.01}, {"portion": "Standard", "quantitySold": 2.0, "netValueOfSales": 14.17}], "avgNetPerUnit": 9.94}, {"id": "wray-nephew", "productName": "Wray & Nephew", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Rum", "quantitySold": 169.0, "netValueOfSales": 1684.19, "grossSales": 2021.0, "discount": 0.0, "valueOfSales": 2021.0, "tax": 336.81, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 100.0, "netValueOfSales": 1166.69}, {"portion": "Standard", "quantitySold": 69.0, "netValueOfSales": 517.5}], "avgNetPerUnit": 9.97}, {"id": "absolut-blue", "productName": "Absolut Blue", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 2866.0, "netValueOfSales": 27762.32, "grossSales": 33360.0, "discount": 45.13, "valueOfSales": 33314.87, "tax": 5552.55, "promotion": 0.0, "portions": [{"portion": "Bottle", "quantitySold": 2.0, "netValueOfSales": 250.0}, {"portion": "Double", "quantitySold": 2179.0, "netValueOfSales": 22674.51}, {"portion": "Standard", "quantitySold": 685.0, "netValueOfSales": 4837.81}], "avgNetPerUnit": 9.69}, {"id": "absolut-citron", "productName": "Absolut Citron", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 1.0, "netValueOfSales": 10.42, "grossSales": 12.5, "discount": 0.0, "valueOfSales": 12.5, "tax": 2.08, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 1.0, "netValueOfSales": 10.42}], "avgNetPerUnit": 10.42}, {"id": "absolut-mango", "productName": "Absolut Mango", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 35.0, "netValueOfSales": 344.59, "grossSales": 413.5, "discount": 0.0, "valueOfSales": 413.5, "tax": 68.91, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 29.0, "netValueOfSales": 302.09}, {"portion": "Standard", "quantitySold": 6.0, "netValueOfSales": 42.5}], "avgNetPerUnit": 9.85}, {"id": "absolut-passionf", "productName": "Absolut PassionF", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 3.0, "netValueOfSales": 31.25, "grossSales": 37.5, "discount": 0.0, "valueOfSales": 37.5, "tax": 6.25, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 3.0, "netValueOfSales": 31.25}], "avgNetPerUnit": 10.42}, {"id": "absolut-raspbery", "productName": "Absolut Raspbery", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 19.0, "netValueOfSales": 177.9, "grossSales": 213.5, "discount": 0.0, "valueOfSales": 213.5, "tax": 35.6, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 13.0, "netValueOfSales": 135.41}, {"portion": "Standard", "quantitySold": 6.0, "netValueOfSales": 42.5}], "avgNetPerUnit": 9.36}, {"id": "absolut-vanilla", "productName": "Absolut Vanilla", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 4.0, "netValueOfSales": 41.66, "grossSales": 50.0, "discount": 0.0, "valueOfSales": 50.0, "tax": 8.34, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 4.0, "netValueOfSales": 41.66}], "avgNetPerUnit": 10.41}, {"id": "absolut-wild-ber", "productName": "Absolut Wild Ber", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 1.0, "netValueOfSales": 7.08, "grossSales": 8.5, "discount": 0.0, "valueOfSales": 8.5, "tax": 1.42, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 7.08}], "avgNetPerUnit": 7.08}, {"id": "grey-goose-orig", "productName": "Grey Goose Orig", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Vodka", "quantitySold": 23.0, "netValueOfSales": 242.5, "grossSales": 291.0, "discount": 0.0, "valueOfSales": 291.0, "tax": 48.5, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 14.0, "netValueOfSales": 175.0}, {"portion": "Standard", "quantitySold": 9.0, "netValueOfSales": 67.5}], "avgNetPerUnit": 10.54}, {"id": "jack-daniels", "productName": "Jack Daniels", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Whiskey", "quantitySold": 189.0, "netValueOfSales": 1755.43, "grossSales": 2106.5, "discount": 0.0, "valueOfSales": 2106.5, "tax": 351.07, "promotion": 0.0, "portions": [{"portion": "Double", "quantitySold": 125.0, "netValueOfSales": 1302.1}, {"portion": "Standard", "quantitySold": 64.0, "netValueOfSales": 453.33}], "avgNetPerUnit": 9.29}, {"id": "jameson-orig", "productName": "Jameson Orig", "division": "Wet", "category": "Spirits", "subCategory": "Spirits Whiskey", "quantitySold": 10.0, "netValueOfSales": 212.92, "grossSales": 255.5, "discount": 0.0, "valueOfSales": 255.5, "tax": 42.58, "promotion": 0.0, "portions": [{"portion": "Bottle", "quantitySold": 1.0, "netValueOfSales": 129.17}, {"portion": "Double", "quantitySold": 6.0, "netValueOfSales": 62.51}, {"portion": "Standard", "quantitySold": 3.0, "netValueOfSales": 21.25}], "avgNetPerUnit": 21.29}, {"id": "blackcur-cordial", "productName": "Blackcur Cordial", "division": "Wet", "category": "Wet Ingredients", "subCategory": "W - Ingred Cord/Syr", "quantitySold": 9.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 9.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "lime-cordial", "productName": "Lime Cordial", "division": "Wet", "category": "Wet Ingredients", "subCategory": "W - Ingred Cord/Syr", "quantitySold": 12.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 12.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "rekorderlig-33cl", "productName": "Rekorderlig 33cl", "division": "Wet", "category": "Wet Ingredients", "subCategory": "W - Recipes", "quantitySold": 7.0, "netValueOfSales": 0.0, "grossSales": 0.0, "discount": 0.0, "valueOfSales": 0.0, "tax": 0.0, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 7.0, "netValueOfSales": 0.0}], "avgNetPerUnit": 0.0}, {"id": "ext-btl-charge", "productName": "Ext Btl Charge", "division": "Wet", "category": "Wet Misc", "subCategory": "\u00a3 - Wet", "quantitySold": 20.0, "netValueOfSales": 833.33, "grossSales": 1000.0, "discount": 0.0, "valueOfSales": 1000.0, "tax": 166.67, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 20.0, "netValueOfSales": 833.33}], "avgNetPerUnit": 41.67}, {"id": "wet-misc", "productName": "Wet Misc", "division": "Wet", "category": "Wet Misc", "subCategory": "\u00a3 - Wet", "quantitySold": 1.0, "netValueOfSales": 2621.64, "grossSales": 3145.97, "discount": 0.0, "valueOfSales": 3145.97, "tax": 524.33, "promotion": 0.0, "portions": [{"portion": "Standard", "quantitySold": 1.0, "netValueOfSales": 2621.64}], "avgNetPerUnit": 2621.64}, {"id": "prospetti-blush", "productName": "Prospetti Blush", "division": "Wet", "category": "Wine", "subCategory": "Wine Rose", "quantitySold": 28.0, "netValueOfSales": 529.84, "grossSales": 635.8, "discount": 0.0, "valueOfSales": 635.8, "tax": 105.96, "promotion": 0.0, "portions": [{"portion": "125ml", "quantitySold": 1.0, "netValueOfSales": 5.67}, {"portion": "250ml", "quantitySold": 9.0, "netValueOfSales": 75.01}, {"portion": "Bottle", "quantitySold": 18.0, "netValueOfSales": 449.16}], "avgNetPerUnit": 18.92}, {"id": "prosecco", "productName": "Prosecco", "division": "Wet", "category": "Wine", "subCategory": "Wine Sparkling", "quantitySold": 2.0, "netValueOfSales": 10.0, "grossSales": 12.0, "discount": 0.0, "valueOfSales": 12.0, "tax": 2.0, "promotion": 0.0, "portions": [{"portion": "125ml", "quantitySold": 2.0, "netValueOfSales": 10.0}], "avgNetPerUnit": 5.0}, {"id": "ca-del-lago", "productName": "Ca' Del Lago", "division": "Wet", "category": "Wine", "subCategory": "Wine White", "quantitySold": 15.0, "netValueOfSales": 130.01, "grossSales": 156.0, "discount": 0.0, "valueOfSales": 156.0, "tax": 25.99, "promotion": 0.0, "portions": [{"portion": "125ml", "quantitySold": 2.0, "netValueOfSales": 10.0}, {"portion": "175ml", "quantitySold": 2.0, "netValueOfSales": 11.67}, {"portion": "250ml", "quantitySold": 10.0, "netValueOfSales": 83.34}, {"portion": "Bottle", "quantitySold": 1.0, "netValueOfSales": 25.0}], "avgNetPerUnit": 8.67}], "categories": [{"category": "Spirits", "quantitySold": 4140.0, "netValueOfSales": 40041.94, "productCount": 19, "shareOfNet": 0.512992927856242, "shareOfVolume": 0.20927058585654348}, {"category": "Beer/Cider", "quantitySold": 3915.0, "netValueOfSales": 16963.55, "productCount": 17, "shareOfNet": 0.21732666252773347, "shareOfVolume": 0.19789718445129656}, {"category": "Softs", "quantitySold": 10240.0, "netValueOfSales": 7633.75, "productCount": 27, "shareOfNet": 0.09779895187452423, "shareOfVolume": 0.5176161350654602}, {"category": "Liqueur/Fortified", "quantitySold": 497.0, "netValueOfSales": 4678.4, "productCount": 4, "shareOfNet": 0.05993680909772708, "shareOfVolume": 0.02512257999292322}, {"category": "Wet Misc", "quantitySold": 21.0, "netValueOfSales": 3454.97, "productCount": 2, "shareOfNet": 0.04426296967518257, "shareOfVolume": 0.0010615174644897133}, {"category": "Shooters/Bombs", "quantitySold": 625.0, "netValueOfSales": 2719.61, "productCount": 8, "shareOfNet": 0.03484198559128539, "shareOfVolume": 0.03159278168124147}, {"category": "Food Dishes", "quantitySold": 222.0, "netValueOfSales": 1893.47, "productCount": 12, "shareOfNet": 0.02425798348201806, "shareOfVolume": 0.011221756053176971}, {"category": "Wine", "quantitySold": 45.0, "netValueOfSales": 669.85, "productCount": 3, "shareOfNet": 0.008581709895287382, "shareOfVolume": 0.002274680281049386}, {"category": "Other Misc", "quantitySold": 50.0, "netValueOfSales": 0.0, "productCount": 2, "shareOfNet": 0.0, "shareOfVolume": 0.0025274225344993177}, {"category": "Wet Ingredients", "quantitySold": 28.0, "netValueOfSales": 0.0, "productCount": 3, "shareOfNet": 0.0, "shareOfVolume": 0.001415356619319618}], "divisions": [{"division": "Wet", "quantitySold": 19511.0, "netValueOfSales": 76162.07, "productCount": 83, "shareOfNet": 0.9757420165179821, "shareOfVolume": 0.9862508214123237}, {"division": "Food", "quantitySold": 222.0, "netValueOfSales": 1893.47, "productCount": 12, "shareOfNet": 0.02425798348201806, "shareOfVolume": 0.011221756053176971}, {"division": "Other", "quantitySold": 50.0, "netValueOfSales": 0.0, "productCount": 2, "shareOfNet": 0.0, "shareOfVolume": 0.0025274225344993177}]}
+{
+  "event": {
+    "title": "Product Sales",
+    "area": "Demo Floor",
+    "manager": "",
+    "site": "Sample Venue",
+    "dateSelection": "09/05/2026 - 09/05/2026",
+    "eventId": "sample-venue-2026-09-05",
+    "eventName": "Sample Venue \u00b7 Demo Floor",
+    "eventDate": "2026-05-09",
+    "sourceFile": "sample-export-a61d.xlsx",
+    "weather": ""
+  },
+  "totals": {
+    "productCount": 56,
+    "lineItemCount": 58,
+    "quantitySold": 12622,
+    "netValueOfSales": 42774.44,
+    "grossSales": 42210.24,
+    "discount": 40.43
+  },
+  "products": [
+    {
+      "id": "sample-b80ada5abf",
+      "productName": "Flatbread Special 92",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 5,
+      "netValueOfSales": 57.89,
+      "grossSales": 74,
+      "discount": 0,
+      "valueOfSales": 77,
+      "tax": 11.67,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 7,
+          "netValueOfSales": 57.29
+        }
+      ],
+      "avgNetPerUnit": 3.96
+    },
+    {
+      "id": "sample-8a55102d39",
+      "productName": "Spiced Wings 69",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 3,
+      "netValueOfSales": 34.38,
+      "grossSales": 35,
+      "discount": 0,
+      "valueOfSales": 33,
+      "tax": 5.3,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 3,
+          "netValueOfSales": 33.69
+        }
+      ],
+      "avgNetPerUnit": 5.88
+    },
+    {
+      "id": "sample-2fc68d02b0",
+      "productName": "Flatbread Special 38",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 16,
+      "netValueOfSales": 95.0,
+      "grossSales": 121,
+      "discount": 2,
+      "valueOfSales": 141,
+      "tax": 25.44,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 14,
+          "netValueOfSales": 111.8
+        }
+      ],
+      "avgNetPerUnit": 4.45
+    },
+    {
+      "id": "sample-48335f1d16",
+      "productName": "Spiced Wings 47",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 7,
+      "netValueOfSales": 50,
+      "grossSales": 82,
+      "discount": 0,
+      "valueOfSales": 68,
+      "tax": 14,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 6,
+          "netValueOfSales": 70
+        }
+      ],
+      "avgNetPerUnit": 4
+    },
+    {
+      "id": "sample-460724584e",
+      "productName": "Crispy Bites 46",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 6,
+      "netValueOfSales": 80.1,
+      "grossSales": 86,
+      "discount": 0,
+      "valueOfSales": 94,
+      "tax": 11.28,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 8,
+          "netValueOfSales": 58.24
+        }
+      ],
+      "avgNetPerUnit": 4.53
+    },
+    {
+      "id": "sample-2e20a63257",
+      "productName": "Flatbread Special 94",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 21,
+      "netValueOfSales": 192.35,
+      "grossSales": 162.98,
+      "discount": 2.11,
+      "valueOfSales": 169.38,
+      "tax": 28.57,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 14,
+          "netValueOfSales": 137.11
+        }
+      ],
+      "avgNetPerUnit": 4.26
+    },
+    {
+      "id": "sample-ec79ba44f8",
+      "productName": "Share Platter 96",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 8,
+      "netValueOfSales": 143,
+      "grossSales": 142,
+      "discount": 0,
+      "valueOfSales": 161,
+      "tax": 21,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 9,
+          "netValueOfSales": 129
+        }
+      ],
+      "avgNetPerUnit": 5.65
+    },
+    {
+      "id": "sample-8ebef124aa",
+      "productName": "Share Platter 34",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 1,
+      "netValueOfSales": 4.42,
+      "grossSales": 7.45,
+      "discount": 0,
+      "valueOfSales": 6.11,
+      "tax": 1.28,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 1,
+          "netValueOfSales": 5.84
+        }
+      ],
+      "avgNetPerUnit": 4.47
+    },
+    {
+      "id": "sample-b0c44ff8e3",
+      "productName": "Crispy Bites 34",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 16,
+      "netValueOfSales": 95,
+      "grossSales": 186,
+      "discount": 0,
+      "valueOfSales": 166,
+      "tax": 25.48,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 13,
+          "netValueOfSales": 99
+        }
+      ],
+      "avgNetPerUnit": 4
+    },
+    {
+      "id": "sample-7628481210",
+      "productName": "Flatbread Special 48",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 18,
+      "netValueOfSales": 95.35,
+      "grossSales": 143.32,
+      "discount": 0,
+      "valueOfSales": 109.1,
+      "tax": 31.42,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 20,
+          "netValueOfSales": 94.37
+        }
+      ],
+      "avgNetPerUnit": 3.4
+    },
+    {
+      "id": "sample-dc0dc0bd11",
+      "productName": "Spiced Wings 99",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 0,
+      "netValueOfSales": 4.78,
+      "grossSales": 10,
+      "discount": 0,
+      "valueOfSales": 7,
+      "tax": 1.39,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 0,
+          "netValueOfSales": 7.75
+        }
+      ],
+      "avgNetPerUnit": 7.71
+    },
+    {
+      "id": "sample-0a8a16cf75",
+      "productName": "Season Bowl 57",
+      "division": "Food",
+      "category": "Food Dishes",
+      "subCategory": "Food Mains",
+      "quantitySold": 5,
+      "netValueOfSales": 46.65,
+      "grossSales": 82,
+      "discount": 0,
+      "valueOfSales": 72,
+      "tax": 14.7,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 5,
+          "netValueOfSales": 45.95
+        }
+      ],
+      "avgNetPerUnit": 3.04
+    },
+    {
+      "id": "sample-f1c2bf712a",
+      "productName": "Craft Pale 29",
+      "division": "Other",
+      "category": "Other Misc",
+      "subCategory": "Trigger Buttons",
+      "quantitySold": 1,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 1,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-e8672c5ce1",
+      "productName": "House Lager 16",
+      "division": "Other",
+      "category": "Other Misc",
+      "subCategory": "Trigger Buttons",
+      "quantitySold": 30,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 25,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-ba00510908",
+      "productName": "Coastal Mule 61",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Draught",
+      "quantitySold": 31,
+      "netValueOfSales": 255.11,
+      "grossSales": 260.62,
+      "discount": 0,
+      "valueOfSales": 322.35,
+      "tax": 44.9,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Half",
+          "quantitySold": 4,
+          "netValueOfSales": 11.48
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 40,
+          "netValueOfSales": 273.92
+        }
+      ],
+      "avgNetPerUnit": 3.5
+    },
+    {
+      "id": "sample-2f804f3e04",
+      "productName": "Orchard Cider 26",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Draught",
+      "quantitySold": 7,
+      "netValueOfSales": 41.98,
+      "grossSales": 54,
+      "discount": 0,
+      "valueOfSales": 35,
+      "tax": 8.72,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 5,
+          "netValueOfSales": 30.38
+        }
+      ],
+      "avgNetPerUnit": 3.55
+    },
+    {
+      "id": "sample-53de3d8517",
+      "productName": "Craft Pale 89",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Draught",
+      "quantitySold": 6,
+      "netValueOfSales": 54.51,
+      "grossSales": 63.21,
+      "discount": 0,
+      "valueOfSales": 42.3,
+      "tax": 9.64,
+      "promotion": 1,
+      "portions": [
+        {
+          "portion": "Half",
+          "quantitySold": 0,
+          "netValueOfSales": 1.14
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 8,
+          "netValueOfSales": 59.32
+        }
+      ],
+      "avgNetPerUnit": 2.45
+    },
+    {
+      "id": "sample-a7c568b003",
+      "productName": "Velvet Negroni 24",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Draught",
+      "quantitySold": 138,
+      "netValueOfSales": 942.24,
+      "grossSales": 1912,
+      "discount": 0,
+      "valueOfSales": 1333,
+      "tax": 204.46,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Half",
+          "quantitySold": 4,
+          "netValueOfSales": 9.63
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 173,
+          "netValueOfSales": 1595.99
+        }
+      ],
+      "avgNetPerUnit": 2.72
+    },
+    {
+      "id": "sample-30a4e114ea",
+      "productName": "Agave Highball 92",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 230,
+      "netValueOfSales": 2026.73,
+      "grossSales": 2699,
+      "discount": 0,
+      "valueOfSales": 2929,
+      "tax": 281.13,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 266,
+          "netValueOfSales": 2120.45
+        }
+      ],
+      "avgNetPerUnit": 4.44
+    },
+    {
+      "id": "sample-91096398bc",
+      "productName": "House Lager 10",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 171,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 148,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-6bfde1b46f",
+      "productName": "House Lager 70",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 631,
+      "netValueOfSales": 4011.8,
+      "grossSales": 3050,
+      "discount": 0,
+      "valueOfSales": 3265,
+      "tax": 463.35,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 422,
+          "netValueOfSales": 3574.88
+        }
+      ],
+      "avgNetPerUnit": 3.03
+    },
+    {
+      "id": "sample-14b641f10d",
+      "productName": "Craft Pale 23",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 140,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 135,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-8aeca8694c",
+      "productName": "Garden Gin Fizz 57",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 162,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 109,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-88b29b58a0",
+      "productName": "Velvet Negroni 12",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 44,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 60,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-672ba35452",
+      "productName": "House Lager 88",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 4,
+      "netValueOfSales": 23.22,
+      "grossSales": 18,
+      "discount": 0,
+      "valueOfSales": 24,
+      "tax": 4.92,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 4,
+          "netValueOfSales": 15.9
+        }
+      ],
+      "avgNetPerUnit": 2.87
+    },
+    {
+      "id": "sample-78cf5cf0d4",
+      "productName": "Velvet Negroni 54",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 125,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 94,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-805a733751",
+      "productName": "Night Sparkler 23",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 320,
+      "netValueOfSales": 1409.16,
+      "grossSales": 1479,
+      "discount": 0,
+      "valueOfSales": 1565,
+      "tax": 290.3,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 285,
+          "netValueOfSales": 1385.17
+        }
+      ],
+      "avgNetPerUnit": 2.94
+    },
+    {
+      "id": "sample-5eb5ac9164",
+      "productName": "Craft Pale 17",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 70,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 89,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-d42b67dd10",
+      "productName": "Coastal Mule 49",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 10,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 9,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-b2917e772d",
+      "productName": "Night Sparkler 53",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 17,
+      "netValueOfSales": 122.38,
+      "grossSales": 99,
+      "discount": 0,
+      "valueOfSales": 142,
+      "tax": 23.2,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 15,
+          "netValueOfSales": 85.84
+        }
+      ],
+      "avgNetPerUnit": 3.16
+    },
+    {
+      "id": "sample-773143dc98",
+      "productName": "Velvet Negroni 60",
+      "division": "Wet",
+      "category": "Beer/Cider",
+      "subCategory": "Beer/Cider Packaged",
+      "quantitySold": 3,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 2,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-ffe7b45e9c",
+      "productName": "Orchard Cider 50",
+      "division": "Wet",
+      "category": "Liqueur/Fortified",
+      "subCategory": "Spirits Liqueurs",
+      "quantitySold": 67,
+      "netValueOfSales": 587.78,
+      "grossSales": 689.59,
+      "discount": 0,
+      "valueOfSales": 595.02,
+      "tax": 134.87,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 42,
+          "netValueOfSales": 315.0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 14,
+          "netValueOfSales": 99.03
+        }
+      ],
+      "avgNetPerUnit": 3.87
+    },
+    {
+      "id": "sample-b8e307ef71",
+      "productName": "Berry Cooler 97",
+      "division": "Wet",
+      "category": "Liqueur/Fortified",
+      "subCategory": "Spirits Liqueurs",
+      "quantitySold": 26,
+      "netValueOfSales": 196.9,
+      "grossSales": 200,
+      "discount": 0,
+      "valueOfSales": 223,
+      "tax": 42.93,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 9,
+          "netValueOfSales": 111.82
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 11,
+          "netValueOfSales": 76.01
+        }
+      ],
+      "avgNetPerUnit": 4.48
+    },
+    {
+      "id": "sample-106c6314da",
+      "productName": "House Lager 28",
+      "division": "Wet",
+      "category": "Liqueur/Fortified",
+      "subCategory": "Spirits Liqueurs",
+      "quantitySold": 116,
+      "netValueOfSales": 1702.22,
+      "grossSales": 1718,
+      "discount": 3.86,
+      "valueOfSales": 1967.99,
+      "tax": 291.86,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 134,
+          "netValueOfSales": 1112.83
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 39,
+          "netValueOfSales": 265.81
+        }
+      ],
+      "avgNetPerUnit": 3.39
+    },
+    {
+      "id": "sample-3956f566b4",
+      "productName": "Orchard Cider 50",
+      "division": "Wet",
+      "category": "Liqueur/Fortified",
+      "subCategory": "Spirits Liqueurs",
+      "quantitySold": 13,
+      "netValueOfSales": 171.95,
+      "grossSales": 145,
+      "discount": 0,
+      "valueOfSales": 122,
+      "tax": 35.16,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 8,
+          "netValueOfSales": 134.52
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 3,
+          "netValueOfSales": 17.51
+        }
+      ],
+      "avgNetPerUnit": 5.52
+    },
+    {
+      "id": "sample-059e7e81bc",
+      "productName": "Craft Pale 53",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Bomb",
+      "quantitySold": 98,
+      "netValueOfSales": 417.88,
+      "grossSales": 831.06,
+      "discount": 0,
+      "valueOfSales": 698.96,
+      "tax": 125.47,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 110,
+          "netValueOfSales": 674.38
+        }
+      ],
+      "avgNetPerUnit": 3.99
+    },
+    {
+      "id": "sample-0ff350ebf7",
+      "productName": "Berry Cooler 13",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Shooters",
+      "quantitySold": 1,
+      "netValueOfSales": 5,
+      "grossSales": 8.94,
+      "discount": 0,
+      "valueOfSales": 8.48,
+      "tax": 1.2,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 1,
+          "netValueOfSales": 4
+        }
+      ],
+      "avgNetPerUnit": 2
+    },
+    {
+      "id": "sample-1d07836ebc",
+      "productName": "Orchard Cider 92",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Spirit Shots",
+      "quantitySold": 48,
+      "netValueOfSales": 144.21,
+      "grossSales": 289.64,
+      "discount": 0,
+      "valueOfSales": 212.06,
+      "tax": 42.18,
+      "promotion": 61.3,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 40,
+          "netValueOfSales": 151.11
+        }
+      ],
+      "avgNetPerUnit": 2.3
+    },
+    {
+      "id": "sample-6dc896cae2",
+      "productName": "Orchard Cider 26",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Spirit Shots",
+      "quantitySold": 6,
+      "netValueOfSales": 28.91,
+      "grossSales": 37.18,
+      "discount": 0,
+      "valueOfSales": 31.24,
+      "tax": 3.93,
+      "promotion": 15,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 7,
+          "netValueOfSales": 17.61
+        }
+      ],
+      "avgNetPerUnit": 2.15
+    },
+    {
+      "id": "sample-98974959b7",
+      "productName": "Coastal Mule 25",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Spirit Shots",
+      "quantitySold": 5,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 5,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-202020621b",
+      "productName": "Citrus Spritz 24",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Spirit Shots",
+      "quantitySold": 32,
+      "netValueOfSales": 181,
+      "grossSales": 181,
+      "discount": 0,
+      "valueOfSales": 206,
+      "tax": 31,
+      "promotion": 32,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 30,
+          "netValueOfSales": 185
+        }
+      ],
+      "avgNetPerUnit": 2.9
+    },
+    {
+      "id": "sample-74bba00c14",
+      "productName": "Agave Highball 80",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Spirit Shots",
+      "quantitySold": 36,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Packages",
+          "quantitySold": 22,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-1ef114106c",
+      "productName": "Agave Highball 32",
+      "division": "Wet",
+      "category": "Shooters/Bombs",
+      "subCategory": "Spirit Shots",
+      "quantitySold": 111,
+      "netValueOfSales": 465.8,
+      "grossSales": 722.72,
+      "discount": 0,
+      "valueOfSales": 524.98,
+      "tax": 86.45,
+      "promotion": 171.26,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 112,
+          "netValueOfSales": 464.92
+        }
+      ],
+      "avgNetPerUnit": 2.59
+    },
+    {
+      "id": "sample-5c6999a6c4",
+      "productName": "Amber Sour 76",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Juice",
+      "quantitySold": 40,
+      "netValueOfSales": 25.3,
+      "grossSales": 28,
+      "discount": 0,
+      "valueOfSales": 25,
+      "tax": 6.51,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 35,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 12,
+          "netValueOfSales": 21.02
+        }
+      ],
+      "avgNetPerUnit": 0.22
+    },
+    {
+      "id": "sample-03747cc264",
+      "productName": "Citrus Spritz 12",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Juice",
+      "quantitySold": 33,
+      "netValueOfSales": 1.27,
+      "grossSales": 1.15,
+      "discount": 0,
+      "valueOfSales": 1.38,
+      "tax": 0.23,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 36,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 0,
+          "netValueOfSales": 0.94
+        }
+      ],
+      "avgNetPerUnit": 0.01
+    },
+    {
+      "id": "sample-4417c7fd74",
+      "productName": "Coastal Mule 73",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Juice",
+      "quantitySold": 144,
+      "netValueOfSales": 15.71,
+      "grossSales": 24,
+      "discount": 0,
+      "valueOfSales": 19,
+      "tax": 3.45,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 101,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 11,
+          "netValueOfSales": 23.51
+        }
+      ],
+      "avgNetPerUnit": 0.11
+    },
+    {
+      "id": "sample-ee9e3f4337",
+      "productName": "Night Sparkler 71",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Juice",
+      "quantitySold": 68,
+      "netValueOfSales": 10.5,
+      "grossSales": 18,
+      "discount": 0,
+      "valueOfSales": 18,
+      "tax": 3.71,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 102,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 8,
+          "netValueOfSales": 17.68
+        }
+      ],
+      "avgNetPerUnit": 0.09
+    },
+    {
+      "id": "sample-7f0a5d0a52",
+      "productName": "Amber Sour 40",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 110,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 112,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-de90af23b6",
+      "productName": "Berry Cooler 31",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 1,
+      "netValueOfSales": 2.03,
+      "grossSales": 3,
+      "discount": 0,
+      "valueOfSales": 2,
+      "tax": 0.46,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 1,
+          "netValueOfSales": 2.03
+        }
+      ],
+      "avgNetPerUnit": 0.89
+    },
+    {
+      "id": "sample-1d28e33bfb",
+      "productName": "Night Sparkler 35",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 8,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 6,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-2dbcd77b70",
+      "productName": "Night Sparkler 41",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 30,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 39,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-97d1011383",
+      "productName": "Zero Spritz 45",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 296,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 197,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 193,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-c19ad09869",
+      "productName": "Velvet Negroni 42",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 678,
+      "netValueOfSales": 1128.5,
+      "grossSales": 929,
+      "discount": 1.09,
+      "valueOfSales": 955.38,
+      "tax": 157.73,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "100ml",
+          "quantitySold": 89,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Dash",
+          "quantitySold": 426,
+          "netValueOfSales": 645.2
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 72,
+          "netValueOfSales": 224.24
+        }
+      ],
+      "avgNetPerUnit": 0.67
+    },
+    {
+      "id": "sample-75f3263396",
+      "productName": "Zero Spritz 69",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 117,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 92,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-fee257f3c1",
+      "productName": "Berry Cooler 25",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 4,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 3,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-ee3034cb47",
+      "productName": "Night Sparkler 41",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 50,
+      "netValueOfSales": 107.8,
+      "grossSales": 125,
+      "discount": 0,
+      "valueOfSales": 140,
+      "tax": 27.42,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "100ml",
+          "quantitySold": 9,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Dash",
+          "quantitySold": 23,
+          "netValueOfSales": 43.61
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 13,
+          "netValueOfSales": 49.09
+        }
+      ],
+      "avgNetPerUnit": 0.92
+    },
+    {
+      "id": "sample-5910d2dd78",
+      "productName": "Garden Gin Fizz 21",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 13,
+      "netValueOfSales": 40.18,
+      "grossSales": 41,
+      "discount": 0,
+      "valueOfSales": 49,
+      "tax": 10.18,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 8,
+          "netValueOfSales": 15
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 6,
+          "netValueOfSales": 28.04
+        }
+      ],
+      "avgNetPerUnit": 1.67
+    },
+    {
+      "id": "sample-46083cd2ba",
+      "productName": "Amber Sour 28",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 6,
+      "netValueOfSales": 12.93,
+      "grossSales": 23.49,
+      "discount": 0,
+      "valueOfSales": 16.97,
+      "tax": 2.92,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 4,
+          "netValueOfSales": 10
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 2,
+          "netValueOfSales": 10.71
+        }
+      ],
+      "avgNetPerUnit": 0.92
+    },
+    {
+      "id": "sample-f93ec06794",
+      "productName": "Berry Cooler 61",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 32,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 34,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-1401b305a7",
+      "productName": "Craft Pale 65",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 1,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 0,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-31ac01b650",
+      "productName": "Citrus Spritz 54",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 1,
+      "netValueOfSales": 1.41,
+      "grossSales": 2,
+      "discount": 0,
+      "valueOfSales": 2,
+      "tax": 0.34,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 0,
+          "netValueOfSales": 1.95
+        }
+      ],
+      "avgNetPerUnit": 1.49
+    },
+    {
+      "id": "sample-a417544215",
+      "productName": "Orchard Cider 62",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 797,
+      "netValueOfSales": 1739.16,
+      "grossSales": 3278.08,
+      "discount": 0,
+      "valueOfSales": 3606.44,
+      "tax": 441.61,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 771,
+          "netValueOfSales": 2917.14
+        }
+      ],
+      "avgNetPerUnit": 1.25
+    },
+    {
+      "id": "sample-3d4c4043b5",
+      "productName": "Night Sparkler 53",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 39,
+      "netValueOfSales": 117.97,
+      "grossSales": 156,
+      "discount": 0,
+      "valueOfSales": 171,
+      "tax": 21.31,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 28,
+          "netValueOfSales": 130.62
+        }
+      ],
+      "avgNetPerUnit": 1.93
+    },
+    {
+      "id": "sample-513e6511a1",
+      "productName": "Coastal Mule 91",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Packaged",
+      "quantitySold": 522,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 294,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 231,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-894df3b8bd",
+      "productName": "Velvet Negroni 96",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Postmix",
+      "quantitySold": 1,
+      "netValueOfSales": 1.59,
+      "grossSales": 1,
+      "discount": 0,
+      "valueOfSales": 2,
+      "tax": 0.26,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 1,
+          "netValueOfSales": 1.24
+        }
+      ],
+      "avgNetPerUnit": 0.63
+    },
+    {
+      "id": "sample-c8783b05fb",
+      "productName": "Coastal Mule 49",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Postmix",
+      "quantitySold": 575,
+      "netValueOfSales": 92.4,
+      "grossSales": 68.72,
+      "discount": 0,
+      "valueOfSales": 99.33,
+      "tax": 12.32,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 508,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 32,
+          "netValueOfSales": 95.29
+        }
+      ],
+      "avgNetPerUnit": 0.07
+    },
+    {
+      "id": "sample-5e36085eba",
+      "productName": "Orchard Cider 50",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Postmix",
+      "quantitySold": 506,
+      "netValueOfSales": 119.62,
+      "grossSales": 134,
+      "discount": 0,
+      "valueOfSales": 126,
+      "tax": 22.55,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 393,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 43,
+          "netValueOfSales": 84.1
+        }
+      ],
+      "avgNetPerUnit": 0.07
+    },
+    {
+      "id": "sample-e067759289",
+      "productName": "Citrus Spritz 30",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Postmix",
+      "quantitySold": 47,
+      "netValueOfSales": 10.46,
+      "grossSales": 14.24,
+      "discount": 0,
+      "valueOfSales": 14.02,
+      "tax": 1.5,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 49,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 5,
+          "netValueOfSales": 11.34
+        }
+      ],
+      "avgNetPerUnit": 0.12
+    },
+    {
+      "id": "sample-c2a058fdf9",
+      "productName": "Garden Gin Fizz 75",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Postmix",
+      "quantitySold": 4,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Dash",
+          "quantitySold": 4,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-1a2f9654c4",
+      "productName": "Agave Highball 32",
+      "division": "Wet",
+      "category": "Softs",
+      "subCategory": "Softs Postmix",
+      "quantitySold": 987,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 642,
+          "netValueOfSales": 0
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 312,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-89d9dbd56b",
+      "productName": "Coastal Mule 91",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Agave",
+      "quantitySold": 58,
+      "netValueOfSales": 321.22,
+      "grossSales": 442.94,
+      "discount": 0,
+      "valueOfSales": 369.07,
+      "tax": 75.29,
+      "promotion": 62,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 12,
+          "netValueOfSales": 175.59
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 33,
+          "netValueOfSales": 192.12
+        }
+      ],
+      "avgNetPerUnit": 3.37
+    },
+    {
+      "id": "sample-5ae4d439a0",
+      "productName": "Garden Gin Fizz 27",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Agave",
+      "quantitySold": 7,
+      "netValueOfSales": 57.49,
+      "grossSales": 72.37,
+      "discount": 0,
+      "valueOfSales": 49.6,
+      "tax": 10.97,
+      "promotion": 8,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 8,
+          "netValueOfSales": 55.75
+        }
+      ],
+      "avgNetPerUnit": 2.37
+    },
+    {
+      "id": "sample-0fc7c2bf25",
+      "productName": "Zero Spritz 99",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Gin",
+      "quantitySold": 7,
+      "netValueOfSales": 86.85,
+      "grossSales": 66,
+      "discount": 0,
+      "valueOfSales": 77,
+      "tax": 15.03,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 3,
+          "netValueOfSales": 54.74
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 3,
+          "netValueOfSales": 18.84
+        }
+      ],
+      "avgNetPerUnit": 4.04
+    },
+    {
+      "id": "sample-36ba3a2530",
+      "productName": "Garden Gin Fizz 15",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Gin",
+      "quantitySold": 49,
+      "netValueOfSales": 335.4,
+      "grossSales": 451.5,
+      "discount": 0,
+      "valueOfSales": 477.04,
+      "tax": 74.22,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 30,
+          "netValueOfSales": 301.61
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 17,
+          "netValueOfSales": 115.03
+        }
+      ],
+      "avgNetPerUnit": 4.23
+    },
+    {
+      "id": "sample-5afaea4208",
+      "productName": "Orchard Cider 80",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Other",
+      "quantitySold": 131,
+      "netValueOfSales": 1163.52,
+      "grossSales": 1526,
+      "discount": 0,
+      "valueOfSales": 1171,
+      "tax": 168.91,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Bottle",
+          "quantitySold": 0,
+          "netValueOfSales": 71.3
+        },
+        {
+          "portion": "Double",
+          "quantitySold": 103,
+          "netValueOfSales": 994.21
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 14,
+          "netValueOfSales": 143.29
+        }
+      ],
+      "avgNetPerUnit": 5.8
+    },
+    {
+      "id": "sample-dab8d78f0c",
+      "productName": "Night Sparkler 35",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Rum",
+      "quantitySold": 21,
+      "netValueOfSales": 231.85,
+      "grossSales": 269,
+      "discount": 0,
+      "valueOfSales": 224,
+      "tax": 50.38,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 11,
+          "netValueOfSales": 182.77
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 9,
+          "netValueOfSales": 62.61
+        }
+      ],
+      "avgNetPerUnit": 3.3
+    },
+    {
+      "id": "sample-b1e1e5d9fb",
+      "productName": "Garden Gin Fizz 33",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Rum",
+      "quantitySold": 151,
+      "netValueOfSales": 1553.43,
+      "grossSales": 1617.31,
+      "discount": 0,
+      "valueOfSales": 2209.56,
+      "tax": 316.35,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Bottle",
+          "quantitySold": 0,
+          "netValueOfSales": 51
+        },
+        {
+          "portion": "Double",
+          "quantitySold": 113,
+          "netValueOfSales": 1192.48
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 49,
+          "netValueOfSales": 306.67
+        }
+      ],
+      "avgNetPerUnit": 4.42
+    },
+    {
+      "id": "sample-b1fdf76773",
+      "productName": "Berry Cooler 25",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Rum",
+      "quantitySold": 8,
+      "netValueOfSales": 81.56,
+      "grossSales": 97,
+      "discount": 0,
+      "valueOfSales": 97,
+      "tax": 14.77,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 6,
+          "netValueOfSales": 59.5
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 1,
+          "netValueOfSales": 5.4
+        }
+      ],
+      "avgNetPerUnit": 4.62
+    },
+    {
+      "id": "sample-56bb0bf785",
+      "productName": "Berry Cooler 31",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Rum",
+      "quantitySold": 62,
+      "netValueOfSales": 1008.83,
+      "grossSales": 738,
+      "discount": 0,
+      "valueOfSales": 790,
+      "tax": 144.83,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 38,
+          "netValueOfSales": 638.18
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 35,
+          "netValueOfSales": 291.87
+        }
+      ],
+      "avgNetPerUnit": 3.64
+    },
+    {
+      "id": "sample-51dc8c4fa6",
+      "productName": "Night Sparkler 65",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 1490,
+      "netValueOfSales": 12076.61,
+      "grossSales": 12477,
+      "discount": 23.2,
+      "valueOfSales": 21254.89,
+      "tax": 2670.78,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Bottle",
+          "quantitySold": 1,
+          "netValueOfSales": 139
+        },
+        {
+          "portion": "Double",
+          "quantitySold": 789,
+          "netValueOfSales": 11654.7
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 343,
+          "netValueOfSales": 2980.09
+        }
+      ],
+      "avgNetPerUnit": 4.7
+    },
+    {
+      "id": "sample-eba450bb09",
+      "productName": "Berry Cooler 91",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 1,
+      "netValueOfSales": 6.27,
+      "grossSales": 6.49,
+      "discount": 0,
+      "valueOfSales": 4.4,
+      "tax": 1.19,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 0,
+          "netValueOfSales": 3.9
+        }
+      ],
+      "avgNetPerUnit": 5.24
+    },
+    {
+      "id": "sample-1bc55f5019",
+      "productName": "House Lager 94",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 14,
+      "netValueOfSales": 166.78,
+      "grossSales": 220.4,
+      "discount": 0,
+      "valueOfSales": 217.91,
+      "tax": 44.03,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 16,
+          "netValueOfSales": 186.69
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 3,
+          "netValueOfSales": 22.91
+        }
+      ],
+      "avgNetPerUnit": 4.71
+    },
+    {
+      "id": "sample-7ce695959e",
+      "productName": "Craft Pale 77",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 2,
+      "netValueOfSales": 15.91,
+      "grossSales": 20.92,
+      "discount": 0,
+      "valueOfSales": 19.73,
+      "tax": 2.31,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 1,
+          "netValueOfSales": 14.47
+        }
+      ],
+      "avgNetPerUnit": 6.16
+    },
+    {
+      "id": "sample-3b751363f9",
+      "productName": "Berry Cooler 19",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 9,
+      "netValueOfSales": 115.1,
+      "grossSales": 114.65,
+      "discount": 0,
+      "valueOfSales": 134.5,
+      "tax": 12.78,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 6,
+          "netValueOfSales": 76.64
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 3,
+          "netValueOfSales": 25.46
+        }
+      ],
+      "avgNetPerUnit": 4.38
+    },
+    {
+      "id": "sample-c94ecc0d7e",
+      "productName": "Craft Pale 11",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 2,
+      "netValueOfSales": 16.41,
+      "grossSales": 28,
+      "discount": 0,
+      "valueOfSales": 22,
+      "tax": 4.25,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 2,
+          "netValueOfSales": 14.71
+        }
+      ],
+      "avgNetPerUnit": 5.32
+    },
+    {
+      "id": "sample-80bde8bc82",
+      "productName": "Velvet Negroni 12",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 1,
+      "netValueOfSales": 3.21,
+      "grossSales": 4.73,
+      "discount": 0,
+      "valueOfSales": 4.67,
+      "tax": 0.58,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 0,
+          "netValueOfSales": 2.54
+        }
+      ],
+      "avgNetPerUnit": 2.67
+    },
+    {
+      "id": "sample-1be20d23ab",
+      "productName": "Night Sparkler 41",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Vodka",
+      "quantitySold": 12,
+      "netValueOfSales": 149.14,
+      "grossSales": 169,
+      "discount": 0,
+      "valueOfSales": 148,
+      "tax": 20.71,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 9,
+          "netValueOfSales": 110
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 4,
+          "netValueOfSales": 29.63
+        }
+      ],
+      "avgNetPerUnit": 4.68
+    },
+    {
+      "id": "sample-b9f823dadd",
+      "productName": "Citrus Spritz 66",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Whiskey",
+      "quantitySold": 112,
+      "netValueOfSales": 767.12,
+      "grossSales": 1084.85,
+      "discount": 0,
+      "valueOfSales": 1236.52,
+      "tax": 200.81,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Double",
+          "quantitySold": 71,
+          "netValueOfSales": 537.77
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 39,
+          "netValueOfSales": 272.45
+        }
+      ],
+      "avgNetPerUnit": 3.51
+    },
+    {
+      "id": "sample-42483bb000",
+      "productName": "Agave Highball 38",
+      "division": "Wet",
+      "category": "Spirits",
+      "subCategory": "Spirits Whiskey",
+      "quantitySold": 5,
+      "netValueOfSales": 113.91,
+      "grossSales": 130.05,
+      "discount": 0,
+      "valueOfSales": 153.3,
+      "tax": 26.91,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Bottle",
+          "quantitySold": 1,
+          "netValueOfSales": 62.65
+        },
+        {
+          "portion": "Double",
+          "quantitySold": 2,
+          "netValueOfSales": 37.19
+        },
+        {
+          "portion": "Standard",
+          "quantitySold": 2,
+          "netValueOfSales": 8.35
+        }
+      ],
+      "avgNetPerUnit": 8.75
+    },
+    {
+      "id": "sample-6245643ec7",
+      "productName": "Citrus Spritz 54",
+      "division": "Wet",
+      "category": "Wet Ingredients",
+      "subCategory": "W - Ingred Cord/Syr",
+      "quantitySold": 4,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 5,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-de757ba691",
+      "productName": "Orchard Cider 98",
+      "division": "Wet",
+      "category": "Wet Ingredients",
+      "subCategory": "W - Ingred Cord/Syr",
+      "quantitySold": 7,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 5,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-f3ba0a2f3f",
+      "productName": "Berry Cooler 31",
+      "division": "Wet",
+      "category": "Wet Ingredients",
+      "subCategory": "W - Recipes",
+      "quantitySold": 3,
+      "netValueOfSales": 0,
+      "grossSales": 0,
+      "discount": 0,
+      "valueOfSales": 0,
+      "tax": 0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 3,
+          "netValueOfSales": 0
+        }
+      ],
+      "avgNetPerUnit": 0
+    },
+    {
+      "id": "sample-96b91d3dd5",
+      "productName": "Garden Gin Fizz 75",
+      "division": "Wet",
+      "category": "Wet Misc",
+      "subCategory": "\u00a3 - Wet",
+      "quantitySold": 12,
+      "netValueOfSales": 355.83,
+      "grossSales": 625,
+      "discount": 0,
+      "valueOfSales": 522,
+      "tax": 60.0,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 12,
+          "netValueOfSales": 315.0
+        }
+      ],
+      "avgNetPerUnit": 15.58
+    },
+    {
+      "id": "sample-7a1ba25009",
+      "productName": "Agave Highball 86",
+      "division": "Wet",
+      "category": "Wet Misc",
+      "subCategory": "\u00a3 - Wet",
+      "quantitySold": 1,
+      "netValueOfSales": 1116.82,
+      "grossSales": 1856.12,
+      "discount": 0,
+      "valueOfSales": 1469.17,
+      "tax": 218.65,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "Standard",
+          "quantitySold": 0,
+          "netValueOfSales": 1090.6
+        }
+      ],
+      "avgNetPerUnit": 1499.58
+    },
+    {
+      "id": "sample-d3a37aeee9",
+      "productName": "Citrus Spritz 54",
+      "division": "Wet",
+      "category": "Wine",
+      "subCategory": "Wine Rose",
+      "quantitySold": 15,
+      "netValueOfSales": 186.5,
+      "grossSales": 239.06,
+      "discount": 0,
+      "valueOfSales": 312.18,
+      "tax": 61.46,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "125ml",
+          "quantitySold": 1,
+          "netValueOfSales": 2.47
+        },
+        {
+          "portion": "250ml",
+          "quantitySold": 5,
+          "netValueOfSales": 42.53
+        },
+        {
+          "portion": "Bottle",
+          "quantitySold": 9,
+          "netValueOfSales": 244.34
+        }
+      ],
+      "avgNetPerUnit": 11.48
+    },
+    {
+      "id": "sample-d9ceb1895c",
+      "productName": "Garden Gin Fizz 57",
+      "division": "Wet",
+      "category": "Wine",
+      "subCategory": "Wine Sparkling",
+      "quantitySold": 1,
+      "netValueOfSales": 6,
+      "grossSales": 5,
+      "discount": 0,
+      "valueOfSales": 4,
+      "tax": 1,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "125ml",
+          "quantitySold": 1,
+          "netValueOfSales": 6
+        }
+      ],
+      "avgNetPerUnit": 3
+    },
+    {
+      "id": "sample-2096afa41f",
+      "productName": "Velvet Negroni 66",
+      "division": "Wet",
+      "category": "Wine",
+      "subCategory": "Wine White",
+      "quantitySold": 6,
+      "netValueOfSales": 81.0,
+      "grossSales": 56,
+      "discount": 0,
+      "valueOfSales": 78,
+      "tax": 12.55,
+      "promotion": 0,
+      "portions": [
+        {
+          "portion": "125ml",
+          "quantitySold": 1,
+          "netValueOfSales": 5
+        },
+        {
+          "portion": "175ml",
+          "quantitySold": 1,
+          "netValueOfSales": 5.91
+        },
+        {
+          "portion": "250ml",
+          "quantitySold": 4,
+          "netValueOfSales": 40.92
+        },
+        {
+          "portion": "Bottle",
+          "quantitySold": 1,
+          "netValueOfSales": 9
+        }
+      ],
+      "avgNetPerUnit": 5.27
+    }
+  ],
+  "categories": [
+    {
+      "category": "Spirits",
+      "quantitySold": 1817,
+      "netValueOfSales": 17017.82,
+      "productCount": 11,
+      "shareOfNet": 0.39785,
+      "shareOfVolume": 0.143955
+    },
+    {
+      "category": "Beer/Cider",
+      "quantitySold": 1546,
+      "netValueOfSales": 10364.73,
+      "productCount": 8,
+      "shareOfNet": 0.242311,
+      "shareOfVolume": 0.122485
+    },
+    {
+      "category": "Softs",
+      "quantitySold": 6636,
+      "netValueOfSales": 3389.38,
+      "productCount": 13,
+      "shareOfNet": 0.079238,
+      "shareOfVolume": 0.525749
+    },
+    {
+      "category": "Liqueur/Fortified",
+      "quantitySold": 205,
+      "netValueOfSales": 2414.05,
+      "productCount": 2,
+      "shareOfNet": 0.056437,
+      "shareOfVolume": 0.016241
+    },
+    {
+      "category": "Wet Misc",
+      "quantitySold": 13,
+      "netValueOfSales": 1247.24,
+      "productCount": 1,
+      "shareOfNet": 0.029159,
+      "shareOfVolume": 0.00103
+    },
+    {
+      "category": "Shooters/Bombs",
+      "quantitySold": 234,
+      "netValueOfSales": 1289.1,
+      "productCount": 4,
+      "shareOfNet": 0.030137,
+      "shareOfVolume": 0.018539
+    },
+    {
+      "category": "Food Dishes",
+      "quantitySold": 122,
+      "netValueOfSales": 939.16,
+      "productCount": 5,
+      "shareOfNet": 0.021956,
+      "shareOfVolume": 0.009666
+    },
+    {
+      "category": "Wine",
+      "quantitySold": 21,
+      "netValueOfSales": 260.57,
+      "productCount": 2,
+      "shareOfNet": 0.006092,
+      "shareOfVolume": 0.001664
+    },
+    {
+      "category": "Other Misc",
+      "quantitySold": 20,
+      "netValueOfSales": 0,
+      "productCount": 1,
+      "shareOfNet": 0.0,
+      "shareOfVolume": 0.001585
+    },
+    {
+      "category": "Wet Ingredients",
+      "quantitySold": 16,
+      "netValueOfSales": 0,
+      "productCount": 2,
+      "shareOfNet": 0.0,
+      "shareOfVolume": 0.001268
+    }
+  ],
+  "divisions": [
+    {
+      "division": "Wet",
+      "quantitySold": 11843,
+      "netValueOfSales": 42269.95,
+      "productCount": 51,
+      "shareOfNet": 0.988206,
+      "shareOfVolume": 0.938282
+    },
+    {
+      "division": "Food",
+      "quantitySold": 84,
+      "netValueOfSales": 1151.23,
+      "productCount": 7,
+      "shareOfNet": 0.026914,
+      "shareOfVolume": 0.006655
+    },
+    {
+      "division": "Other",
+      "quantitySold": 19,
+      "netValueOfSales": 0,
+      "productCount": 1,
+      "shareOfNet": 0.0,
+      "shareOfVolume": 0.001505
+    }
+  ]
+}

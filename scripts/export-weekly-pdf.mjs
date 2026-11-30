@@ -4,7 +4,7 @@ import { join } from 'node:path'
 
 const OUT_DIR = '/cursor/stores/self/docs'
 mkdirSync(OUT_DIR, { recursive: true })
-const OUT = join(OUT_DIR, 'luna-springs-weekly-report.pdf')
+const OUT = join(OUT_DIR, 'sample-venue-weekly-report.pdf')
 
 const browser = await chromium.launch({
   executablePath: '/usr/bin/google-chrome-stable',
