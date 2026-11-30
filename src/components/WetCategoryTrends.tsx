@@ -13,17 +13,6 @@ export function WetCategoryTrends({ trend }: Props) {
     [categories, weeks],
   )
 
-  const maxByCat = useMemo(() => {
-    const map: Record<string, number> = {}
-    for (const c of categories) {
-      const vals = weeks
-        .map((w) => w.byCategory[c])
-        .filter((v): v is number => v != null)
-      map[c] = Math.max(0.001, ...vals)
-    }
-    return map
-  }, [categories, weeks])
-
   return (
     <article className="panel rank-card wet-category-trends" aria-labelledby="wet-cat-title">
       <header>
@@ -68,15 +57,9 @@ export function WetCategoryTrends({ trend }: Props) {
                         </td>
                       )
                     }
-                    const pctH = (v / maxByCat[cat]) * 100
                     return (
                       <td key={w.eventId ?? i} className={w.isCurrent ? 'current' : undefined}>
-                        <div className="cell-spark">
-                          <div className="spark-track">
-                            <div className="spark-fill" style={{ width: `${pctH}%` }} />
-                          </div>
-                          <span className="cell-val">{formatPct(v, 1)}</span>
-                        </div>
+                        <span className="cell-val">{formatPct(v, 1)}</span>
                       </td>
                     )
                   })}

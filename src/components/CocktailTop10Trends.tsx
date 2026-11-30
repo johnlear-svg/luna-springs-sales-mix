@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import type { CocktailTop10Trend } from '../lib/analytics'
-import { cocktailTrendDelta, formatNumber, formatPct } from '../lib/analytics'
+import { cocktailTrendTotalQty, formatNumber } from '../lib/analytics'
 
 type Props = {
   trend: CocktailTop10Trend
@@ -8,18 +8,10 @@ type Props = {
 
 export function CocktailTop10Trends({ trend }: Props) {
   const { names, weeks } = trend
-  const deltas = useMemo(
-    () => Object.fromEntries(names.map((n) => [n, cocktailTrendDelta(weeks, n)])),
+  const totals = useMemo(
+    () => Object.fromEntries(names.map((n) => [n, cocktailTrendTotalQty(weeks, n)])),
     [names, weeks],
   )
-  const maxByName = useMemo(() => {
-    const map: Record<string, number> = {}
-    for (const n of names) {
-      const vals = weeks.map((w) => w.byName[n]).filter((v): v is number => v != null)
-      map[n] = Math.max(1, ...vals)
-    }
-    return map
-  }, [names, weeks])
 
   return (
     <article className="panel rank-card cocktail-top10-trends" aria-labelledby="cocktail-trend-title">
@@ -41,55 +33,36 @@ export function CocktailTop10Trends({ trend }: Props) {
                   {w.label}
                 </th>
               ))}
-              <th className="delta-col">Δ</th>
+              <th className="delta-col">Quantity sold</th>
             </tr>
           </thead>
           <tbody>
-            {names.map((name, rank) => {
-              const d = deltas[name]
-              const deltaLabel =
-                d.delta == null
-                  ? '—'
-                  : `${d.delta >= 0 ? '+' : ''}${formatNumber(d.delta)}${
-                      d.deltaPct == null ? '' : ` (${d.deltaPct >= 0 ? '+' : ''}${formatPct(d.deltaPct, 0)})`
-                    }`
-              return (
-                <tr key={name}>
-                  <th scope="row" className="cat-col">
-                    <span className="trend-rank">{rank + 1}</span>
-                    {name}
-                  </th>
-                  {weeks.map((w, i) => {
-                    const v = w.byName[name]
-                    if (w.isPlaceholder || v == null) {
-                      return (
-                        <td key={w.eventId ?? `ph-${i}`} className="placeholder">
-                          <span className="cell-empty">—</span>
-                        </td>
-                      )
-                    }
-                    const pctH = (v / maxByName[name]) * 100
+            {names.map((name, rank) => (
+              <tr key={name}>
+                <th scope="row" className="cat-col">
+                  <span className="trend-rank">{rank + 1}</span>
+                  {name}
+                </th>
+                {weeks.map((w, i) => {
+                  const v = w.byName[name]
+                  if (w.isPlaceholder || v == null) {
                     return (
-                      <td key={w.eventId ?? i} className={w.isCurrent ? 'current' : undefined}>
-                        <div className="cell-spark">
-                          <div className="spark-track">
-                            <div className="spark-fill cocktail" style={{ width: `${pctH}%` }} />
-                          </div>
-                          <span className="cell-val">{formatNumber(v)}</span>
-                        </div>
+                      <td key={w.eventId ?? `ph-${i}`} className="placeholder">
+                        <span className="cell-empty">—</span>
                       </td>
                     )
-                  })}
-                  <td
-                    className={`delta-col${
-                      d.delta == null ? '' : d.delta >= 0 ? ' up' : ' down'
-                    }`}
-                  >
-                    {deltaLabel}
-                  </td>
-                </tr>
-              )
-            })}
+                  }
+                  return (
+                    <td key={w.eventId ?? i} className={w.isCurrent ? 'current' : undefined}>
+                      <span className="cell-val">{formatNumber(v)}</span>
+                    </td>
+                  )
+                })}
+                <td className="delta-col total-qty">
+                  {formatNumber(totals[name] ?? 0)}
+                </td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>

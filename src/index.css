@@ -253,9 +253,15 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   background: linear-gradient(90deg, var(--mint), #7ec8b8);
 }
 .cell-val { font-variant-numeric: tabular-nums; color: var(--fog); font-size: 0.72rem; }
+.wet-cat-table td { text-align: right; }
 .wet-cat-table td.current .cell-val { color: var(--champagne-soft); font-weight: 600; }
 .delta-col.up { color: var(--mint); }
 .delta-col.down { color: #e08a7a; }
+.delta-col.total-qty {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--text);
+}
 
 @media (max-width: 960px) {
   .trend-chart { grid-template-columns: repeat(5, minmax(0, 1fr)); }

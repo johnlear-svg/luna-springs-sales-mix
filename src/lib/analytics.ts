@@ -98,9 +98,10 @@ function hasNetSales(p: Product): boolean {
   return p.netValueOfSales != null && p.netValueOfSales > 0
 }
 
-/** Softs only appear on volume boards when they carry net > 0 (no £0 soft dashes). */
+/** Soft drinks are excluded from volume leaderboards; other lines need net > 0. */
 export function isVolumeEligible(p: Product): boolean {
   if (!hasNetSales(p)) return false
+  if (p.category === 'Softs' || p.category.toLowerCase().includes('soft')) return false
   return true
 }
 
@@ -547,8 +548,8 @@ function cocktailQtyByName(products: Product[] | undefined): Map<string, number>
 }
 
 /**
- * Trailing lookback of quantity for the current week's top N cocktails
- * (by quantity, net > 0). Empty slots for weeks not yet in the library.
+ * Trailing lookback of cocktail quantity. Top N ranked by total sold across
+ * the window (most popular first). Empty slots for weeks not yet in the library.
  */
 export function cocktailTop10TrendWindow(
   allWeeks: StoredEvent[],
@@ -578,9 +579,15 @@ export function cocktailTop10TrendWindow(
   const available = sorted.slice(startIdx, endIdx + 1)
   const missing = lookback - available.length
 
-  const currentMap = cocktailQtyByName(current.exampleCocktails)
-  const names = [...currentMap.entries()]
-    .sort((a, b) => b[1] - a[1])
+  const totals = new Map<string, number>()
+  const weekMaps = available.map((ev) => cocktailQtyByName(ev.exampleCocktails))
+  for (const map of weekMaps) {
+    for (const [name, qty] of map) {
+      totals.set(name, (totals.get(name) || 0) + qty)
+    }
+  }
+  const names = [...totals.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, topN)
     .map(([name]) => name)
 
@@ -596,8 +603,9 @@ export function cocktailTop10TrendWindow(
     })
   }
 
-  for (const ev of available) {
-    const map = cocktailQtyByName(ev.exampleCocktails)
+  for (let wi = 0; wi < available.length; wi++) {
+    const ev = available[wi]
+    const map = weekMaps[wi]
     weeks.push({
       label: shortWeekLabel(ev.name, ev.date),
       date: ev.date,
@@ -609,6 +617,20 @@ export function cocktailTop10TrendWindow(
   }
 
   return { names, weeks }
+}
+
+/** Sum of quantity sold across non-placeholder weeks for a cocktail. */
+export function cocktailTrendTotalQty(
+  weeks: CocktailTrendWeekCell[],
+  name: string,
+): number {
+  let sum = 0
+  for (const w of weeks) {
+    if (w.isPlaceholder) continue
+    const v = w.byName[name]
+    if (v != null) sum += v
+  }
+  return sum
 }
 
 /** Qty delta first→last available week for a cocktail row. */

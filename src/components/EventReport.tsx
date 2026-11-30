@@ -188,6 +188,7 @@ export function EventReport({
             ))}
           </ol>
         </article>
+        <WetCategoryTrends trend={wetCatTrend} />
       </section>
 
       <section id="incremental">
@@ -235,7 +236,6 @@ export function EventReport({
           </article>
         </div>
         <WeekTrendComparison points={weekTrend} />
-        <WetCategoryTrends trend={wetCatTrend} />
         <DoublesTargetCalculator data={data} />
       </section>
 
