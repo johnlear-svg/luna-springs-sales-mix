@@ -6,8 +6,8 @@ import { defaultHourlyTemplate, ensureHourlySales } from './hourly'
 import type { Product } from '../types'
 
 /** Bump when seed shape / week set changes so browsers re-import. */
-const STORAGE_KEY = 'nightcap-sales-mix-weeks-v6-sample'
-const ACTIVE_KEY = 'nightcap-sales-mix-active-v6-sample'
+const STORAGE_KEY = 'nightcap-sales-mix-weeks-v7-sample20'
+const ACTIVE_KEY = 'nightcap-sales-mix-active-v7-sample20'
 
 export type NewEventInput = {
   name: string
@@ -88,15 +88,16 @@ export function loadEvents(): StoredEvent[] {
   const weeks = weekSeedEvents()
   const seeded = weeks.length ? weeks : [seedEvent()]
   writeAll(seeded)
-  localStorage.setItem(ACTIVE_KEY, seeded[0].id)
+  // Prefer the latest week so 10-week trackers are fully populated.
+  localStorage.setItem(ACTIVE_KEY, seeded[seeded.length - 1].id)
   return seeded
 }
 
-/** Reset library to the June week seed (dev / redesign helper). */
+/** Reset library to the sample week seed (dev / redesign helper). */
 export function resetToJuneWeeks(): StoredEvent[] {
   const seeded = weekSeedEvents()
   writeAll(seeded)
-  localStorage.setItem(ACTIVE_KEY, seeded[0].id)
+  localStorage.setItem(ACTIVE_KEY, seeded[seeded.length - 1]?.id ?? '')
   return seeded
 }
 
