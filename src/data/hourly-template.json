@@ -1,0 +1,16 @@
+{
+  "measure": "Net Sales Discount Applied",
+  "isTemplate": true,
+  "note": "Sample hourly template for future events — not this event’s real mix hours.",
+  "hours": ["13:00","14:00","15:00","16:00","17:00","18:00","19:00","20:00","21:00","22:00","23:00","00:00","01:00"],
+  "areas": [
+    {
+      "areaName": "Main Bar",
+      "divisions": [
+        {"divisionName": "Wet", "values": [0, 52.49, 234.91, 412.5, 688.2, 1250.75, 2104.3, 3420.15, 4012.8, 3566.4, 2890.1, 1544.25, 620.8]},
+        {"divisionName": "Food", "values": [18.5, 42.0, 95.25, 140.0, 188.75, 210.5, 165.0, 98.25, 55.0, 22.5, 0, 0, 0]},
+        {"divisionName": "Other", "values": [0, 0, 12.5, 0, 25.0, 40.0, 55.0, 70.0, 35.0, 15.0, 10.0, 0, 0]}
+      ]
+    }
+  ]
+}

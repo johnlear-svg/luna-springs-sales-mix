@@ -1,0 +1,130 @@
+[
+  {
+    "division": "Food",
+    "category": "Food Dishes",
+    "subCategory": "Food Brunch",
+    "productName": "Buffalo Strips",
+    "portion": "Standard",
+    "quantitySold": 80
+  },
+  {
+    "division": "Food",
+    "category": "Food Dishes",
+    "subCategory": "Food Brunch",
+    "productName": "Chicken & Chips",
+    "portion": "Standard",
+    "quantitySold": 7
+  },
+  {
+    "division": "Food",
+    "category": "Food Dishes",
+    "subCategory": "Food Brunch",
+    "productName": "Jackfruit Box",
+    "portion": "Standard",
+    "quantitySold": 7
+  },
+  {
+    "division": "Food",
+    "category": "Food Dishes",
+    "subCategory": "Food Brunch",
+    "productName": "Oriental Strips",
+    "portion": "Standard",
+    "quantitySold": 80
+  },
+  {
+    "division": "Food",
+    "category": "Food Dishes",
+    "subCategory": "Food Brunch",
+    "productName": "Pornstar Munchbo",
+    "portion": "Standard",
+    "quantitySold": 49
+  },
+  {
+    "division": "Wet",
+    "category": "Beer/Cider",
+    "subCategory": "Beer/Cider Draught",
+    "productName": "Aspall Draught",
+    "portion": "Standard",
+    "quantitySold": 21
+  },
+  {
+    "division": "Wet",
+    "category": "Beer/Cider",
+    "subCategory": "Beer/Cider Draught",
+    "productName": "Caffrey's Draugh",
+    "portion": "Standard",
+    "quantitySold": 5
+  },
+  {
+    "division": "Wet",
+    "category": "Beer/Cider",
+    "subCategory": "Beer/Cider Draught",
+    "productName": "Felt Peach Draug",
+    "portion": "Standard",
+    "quantitySold": 2
+  },
+  {
+    "division": "Wet",
+    "category": "Beer/Cider",
+    "subCategory": "Beer/Cider Draught",
+    "productName": "Madri Draught",
+    "portion": "Standard",
+    "quantitySold": 43
+  },
+  {
+    "division": "Wet",
+    "category": "Cocktails",
+    "subCategory": "Cocktail Non-Alc",
+    "productName": "NA Pornstar Mart",
+    "portion": "Standard",
+    "quantitySold": 52
+  },
+  {
+    "division": "Wet",
+    "category": "Cocktails",
+    "subCategory": "Cocktail Non-Alc",
+    "productName": "Non-Alc Pina Col",
+    "portion": "Standard",
+    "quantitySold": 19
+  },
+  {
+    "division": "Wet",
+    "category": "Cocktails",
+    "subCategory": "Cocktail Sharers",
+    "productName": "Aperol Jug",
+    "portion": "Standard",
+    "quantitySold": 49
+  },
+  {
+    "division": "Wet",
+    "category": "Cocktails",
+    "subCategory": "Cocktail Sharers",
+    "productName": "Gin Fizz Jug",
+    "portion": "Standard",
+    "quantitySold": 21
+  },
+  {
+    "division": "Wet",
+    "category": "Cocktails",
+    "subCategory": "Cocktail Sharers",
+    "productName": "Pornstar Jug",
+    "portion": "Standard",
+    "quantitySold": 84
+  },
+  {
+    "division": "Wet",
+    "category": "Cocktails",
+    "subCategory": "Cocktail Sharers",
+    "productName": "Summer Fizz",
+    "portion": "Standard",
+    "quantitySold": 65
+  },
+  {
+    "division": "Wet",
+    "category": "Wine",
+    "subCategory": "Wine Sparkling",
+    "productName": "Spumante",
+    "portion": "125ml",
+    "quantitySold": 489
+  }
+]
