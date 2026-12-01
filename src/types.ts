@@ -103,7 +103,7 @@ export type StoredEvent = {
   dataset: SalesDataset
   hourlySales: HourlySalesReport
   /**
-   * Example cocktail SKUs (sample venue does not sell cocktails yet —
+   * Example cocktail SKUs (Luna Springs does not sell cocktails yet —
    * attached for report layout / future weeks).
    */
   exampleCocktails?: Product[]

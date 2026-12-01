@@ -6,8 +6,8 @@ import { defaultHourlyTemplate, ensureHourlySales } from './hourly'
 import type { Product } from '../types'
 
 /** Bump when seed shape / week set changes so browsers re-import. */
-const STORAGE_KEY = 'nightcap-sales-mix-weeks-v7-sample20'
-const ACTIVE_KEY = 'nightcap-sales-mix-active-v7-sample20'
+const STORAGE_KEY = 'nightcap-sales-mix-weeks-v8-luna20'
+const ACTIVE_KEY = 'nightcap-sales-mix-active-v8-luna20'
 
 export type NewEventInput = {
   name: string
@@ -48,8 +48,8 @@ function normalizeEvent(raw: StoredEvent): StoredEvent {
 function seedEvent(): StoredEvent {
   const dataset = cloneSeed()
   return {
-    id: dataset.event.eventId || 'sample-venue-seed',
-    name: dataset.event.eventName || 'Sample Venue · Seed week',
+    id: dataset.event.eventId || 'luna-springs-seed',
+    name: dataset.event.eventName || 'Luna Springs · Seed week',
     date: dataset.event.eventDate || '2026-06-01',
     weather: dataset.event.weather || '',
     attendees: null,

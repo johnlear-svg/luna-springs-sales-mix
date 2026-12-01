@@ -51,7 +51,7 @@ function App() {
       <div className="atmosphere" aria-hidden="true" />
       <header className="top shell">
         <div className="top-bar">
-          <div className="pill">Weekly sales mix · Sample data</div>
+          <div className="pill">Weekly sales mix · Luna Springs (sample weeks)</div>
           <div className="top-actions no-print">
             {notice ? <div className="notice">{notice}</div> : null}
             <button
