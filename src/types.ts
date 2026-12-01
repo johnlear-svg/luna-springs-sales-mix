@@ -48,7 +48,8 @@ export type EventMeta = {
   eventId: string
   eventName: string
   eventDate: string
-  sourceFile: string
+  /** Optional; omit or leave blank in public sample seeds. */
+  sourceFile?: string
   weather?: string
 }
 
@@ -103,7 +104,7 @@ export type StoredEvent = {
   dataset: SalesDataset
   hourlySales: HourlySalesReport
   /**
-   * Example cocktail SKUs (Luna Springs does not sell cocktails yet —
+   * Example cocktail SKUs (venue does not sell cocktails yet —
    * attached for report layout / future weeks).
    */
   exampleCocktails?: Product[]

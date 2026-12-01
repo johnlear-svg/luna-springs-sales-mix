@@ -3,7 +3,7 @@ import { areaSubtotal, formatHourlyCell, grandTotal, rowTotal } from '../lib/hou
 
 type Props = { report: HourlySalesReport }
 
-/** Hourly grid without Sales Area column — venue is Luna Springs. */
+/** Hourly grid without Sales Area column. */
 export function HourlySalesTable({ report }: Props) {
   const grand = grandTotal(report)
   const grandSum = rowTotal(grand)
