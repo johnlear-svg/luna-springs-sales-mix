@@ -64,7 +64,7 @@ const CATALOGUE: Def[] = [
   simple('Sample BuzzBallz', 'Wet', 'Beer/Cider', 'Beer/Cider Packaged', 4200, 3.4),
   simple('Sample Brunch Strips', 'Food', 'Food Dishes', 'Food Brunch', 2400, 8.1),
   simple('Sample Brunch Box', 'Food', 'Food Dishes', 'Food Brunch', 1500, 9.4),
-  simple('Sample Brunch Munchbox', 'Food', 'Food Dishes', 'Food Brunch', 1100, 8.6),
+  simple('Sample Brunch Platter', 'Food', 'Food Dishes', 'Food Brunch', 1100, 8.6),
   simple('Sample Brunch £29', 'Wet', 'Wet Misc', 'Brunch Revenue', 2800, 24.2),
   simple('Sample Brunch £39', 'Wet', 'Wet Misc', 'Brunch Revenue', 1900, 32.5),
   simple('Sample Berry Jug', 'Wet', 'Cocktails', 'Cocktail Sharers', 2900, 0.4),
