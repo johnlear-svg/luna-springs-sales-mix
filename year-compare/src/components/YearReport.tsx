@@ -3,6 +3,8 @@ import type { Product, RankedProduct } from '../types'
 import { doublesPct, formatCurrency, formatNumber, formatPct, isShotProduct } from '../lib/analytics'
 import type { YearMetrics } from '../lib/yearMetrics'
 import { YEARS, type Year } from '../lib/storage'
+import { DoublesTargetCalculator } from './DoublesTargetCalculator'
+import { isBrunchJug } from '../lib/brunch'
 
 type Props = {
   metrics: Record<Year, YearMetrics>
@@ -95,6 +97,30 @@ function RankCard({ title, share, items, mode }: {
   )
 }
 
+function BrunchList({ title, share, items, jugs }: { title: string; share: string; items: Product[]; jugs?: boolean }) {
+  const max = items[0]?.quantitySold || 1
+  return (
+    <article className="panel rank-card">
+      <header><h3>{title}</h3><div className="share">{share}</div></header>
+      <ol className="rank-list compact">
+        {items.map((p, i) => (
+          <li className="rank-row" key={p.id}>
+            <span className="rank-num">{i + 1}</span>
+            <div className="rank-main">
+              <span className="rank-name">{p.productName}</span>
+              <div className="bar-track"><div className="bar-fill volume" style={{ width: `${(p.quantitySold / max) * 100}%` }} /></div>
+            </div>
+            <div className="rank-metric">
+              {formatNumber(p.quantitySold)}
+              <small>{jugs && isBrunchJug(p) ? `${formatNumber(p.quantitySold * 4)} drinks` : formatCurrency(p.netValueOfSales)}</small>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </article>
+  )
+}
+
 function Heading({ eyebrow, title }: { eyebrow: string; title: string }) {
   return <div className="section-head"><div><span className="eyebrow">{eyebrow}</span><h2>{title}</h2></div></div>
 }
@@ -122,6 +148,18 @@ export function YearReport({ metrics, period }: Props) {
     { label: 'Total shots', a: m1.shots.totalShots, b: m2.shots.totalShots, fmt: formatNumber, mode: 'abs' },
     { label: 'Shot net revenue', a: m1.shots.totalShotNet, b: m2.shots.totalShotNet, fmt: formatCurrency, mode: 'abs' },
     { label: 'Cocktail net revenue', a: m1.cocktailNet, b: m2.cocktailNet, fmt: formatCurrency, mode: 'abs' },
+  ]
+
+  const b1 = m1.brunch
+  const b2 = m2.brunch
+  const pctBrunchWet = (b: typeof b1) => (b.packageNet + b.foodNet ? b.packageNet / (b.packageNet + b.foodNet) : null)
+  const brunchKpis: Kpi[] = [
+    { label: 'People booked', a: b1.peopleBooked, b: b2.peopleBooked, fmt: formatNumber, mode: 'abs' },
+    { label: 'Avg drinks per person', a: b1.avgDrinksPerPerson, b: b2.avgDrinksPerPerson, fmt: (n) => n.toFixed(2), mode: 'abs', hintA: b1.triggerPerPerson == null ? undefined : `${b1.triggerPerPerson.toFixed(2)} via brunch-wet button`, hintB: b2.triggerPerPerson == null ? undefined : `${b2.triggerPerPerson.toFixed(2)} via brunch-wet button` },
+    { label: 'Brunch food revenue', a: b1.foodNet, b: b2.foodNet, fmt: formatCurrency, mode: 'abs' },
+    { label: 'Brunch wet revenue (packages)', a: b1.packageNet, b: b2.packageNet, fmt: formatCurrency, mode: 'abs', hintA: formatPct(pctBrunchWet(b1) ?? 0) + ' wet', hintB: formatPct(pctBrunchWet(b2) ?? 0) + ' wet' },
+    { label: 'Packages sold', a: b1.packagesSold, b: b2.packagesSold, fmt: formatNumber, mode: 'abs' },
+    { label: 'Avg net / package', a: b1.avgPackageNet, b: b2.avgPackageNet, fmt: formatCurrency, mode: 'abs' },
   ]
 
   const wetRows = useMemo(() => {
@@ -291,6 +329,29 @@ export function YearReport({ metrics, period }: Props) {
               </article>
             )
           })}
+        </div>
+        <div className="rank-grid calc-grid">
+          <DoublesTargetCalculator data={m1.data} year={Y1} />
+          <DoublesTargetCalculator data={m2.data} year={Y2} />
+        </div>
+      </section>
+
+      <section id="brunch">
+        <Heading eyebrow="Brunch" title="Brunch report" />
+        <p className="cmp-note">
+          The exports have no dates or brunch time window. Covers = Food Brunch items sold (one per guest); wet revenue = the “Brunch £xx” package tickets booked under Wet Misc;
+          drinks = Cocktail Sharers lines (the brunch jugs), each counted as 4 drinks.
+        </p>
+        <div className="kpi-grid snapshot-kpis-six">
+          {brunchKpis.map((k) => <KpiCompare key={k.label} k={k} />)}
+        </div>
+        <div className="rank-grid">
+          <BrunchList title={`Brunch food by quantity · ${Y1}`} share="Food Brunch items" items={m1.brunch.foodItems} />
+          <BrunchList title={`Brunch food by quantity · ${Y2}`} share="Food Brunch items" items={m2.brunch.foodItems} />
+          <BrunchList title={`Brunch jugs & sharers · ${Y1}`} share="Jug = 4 drinks" items={m1.brunch.drinkItems} jugs />
+          <BrunchList title={`Brunch jugs & sharers · ${Y2}`} share="Jug = 4 drinks" items={m2.brunch.drinkItems} jugs />
+          <BrunchList title={`Brunch packages · ${Y1}`} share="Tickets sold" items={m1.brunch.packages} />
+          <BrunchList title={`Brunch packages · ${Y2}`} share="Tickets sold" items={m2.brunch.packages} />
         </div>
       </section>
 

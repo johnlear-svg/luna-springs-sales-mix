@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { YearReport } from './components/YearReport'
 import { formatCurrency } from './lib/analytics'
+import { applyCategoryOverrides } from './lib/overrides'
 import { parseProductMixCsv } from './lib/productMix'
 import { makeSampleDataset } from './lib/sample'
 import { YEARS, clearStore, loadStore, saveStore, type Year, type YearStore } from './lib/storage'
@@ -15,7 +16,7 @@ function App() {
 
   const metrics = useMemo(() => {
     const out = {} as Record<Year, YearMetrics>
-    for (const y of YEARS) out[y] = computeMetrics(store.years[y]?.dataset ?? makeSampleDataset(y))
+    for (const y of YEARS) out[y] = computeMetrics(applyCategoryOverrides(store.years[y]?.dataset ?? makeSampleDataset(y)))
     return out
   }, [store])
 

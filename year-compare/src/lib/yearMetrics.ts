@@ -9,6 +9,7 @@ import {
   topCocktails,
   topFood,
 } from './analytics'
+import { summariseBrunch } from './brunch'
 
 const isNonProductLine = (p: Product) =>
   p.division === 'Door' || p.subCategory.toLowerCase() === 'trigger buttons'
@@ -60,6 +61,7 @@ export function computeMetrics(data: SalesDataset) {
     cocktailVol: topCocktails(cocktailProducts, 15, 'volume'),
     cocktailRev: topCocktails(cocktailProducts, 15, 'net'),
     wetCategories,
+    brunch: summariseBrunch(data.products),
   }
 }
 
