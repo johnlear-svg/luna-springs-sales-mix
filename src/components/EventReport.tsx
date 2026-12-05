@@ -176,7 +176,7 @@ export function EventReport({
           <RankCard title="By net revenue" share={`${formatPct(revShare.netShare)} of net`} items={topRev} max={maxRev} mode="net" />
         </div>
         <article className="panel rank-card food-board">
-          <header><h3>Food top sellers</h3><div className="share">By volume</div></header>
+          <header><h3>Food top sellers</h3><div className="share">By volume · excl. brunch</div></header>
           <ol className="rank-list food-list">
             {foodTop.map((p) => (
               <li className="rank-row" key={p.id}>
