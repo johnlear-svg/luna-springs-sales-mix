@@ -353,3 +353,56 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .cmp-badge { margin-left: 0.5rem; padding: 0.05rem 0.4rem; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--champagne-soft); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em; }
 @media (max-width: 760px) { .upload-grid { grid-template-columns: 1fr; } .rank-grid { grid-template-columns: 1fr; } }
 @media print { .cmp-table { min-width: 0 !important; font-size: 0.65rem; } .sample-banner { break-inside: avoid; } }
+
+/* Staff incentive block in doubles calculator */
+.incentive-block {
+  margin-top: 0.9rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+.incentive-block h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+}
+.incentive-inputs {
+  margin-top: 0.65rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+.incentive-grid {
+  margin-top: 0.7rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+.incentive-grid.two-costs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.incentive-grid .label {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.incentive-grid strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+.incentive-grid small {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--fog);
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+@media (max-width: 960px) {
+  .incentive-inputs,
+  .incentive-grid,
+  .incentive-grid.two-costs {
+    grid-template-columns: 1fr;
+  }
+}

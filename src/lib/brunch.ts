@@ -1,7 +1,6 @@
 import type { Product } from '../types'
-import brunchRows from '../data/brunch-sales-mix.json'
 
-type BrunchRow = {
+export type BrunchRow = {
   division: string
   category: string
   subCategory: string
@@ -9,8 +8,6 @@ type BrunchRow = {
   portion: string
   quantitySold: number
 }
-
-const rows = brunchRows as BrunchRow[]
 
 /** Fallback £ net / unit for brunch-only SKUs not in the weekly product library. */
 const BRUNCH_UNIT_NET_FALLBACK: Record<string, number> = {
@@ -47,18 +44,18 @@ function lookupUnitNet(
   return fallback != null ? fallback : null
 }
 
-export function brunchFoodRows(): BrunchRow[] {
+export function brunchFoodRows(rows: BrunchRow[] = []): BrunchRow[] {
   return rows.filter(
     (r) => r.category === 'Food Dishes' && r.subCategory === 'Food Brunch',
   )
 }
 
-export function brunchPeopleBooked(): number {
-  return brunchFoodRows().reduce((s, r) => s + r.quantitySold, 0)
+export function brunchPeopleBooked(rows: BrunchRow[] = []): number {
+  return brunchFoodRows(rows).reduce((s, r) => s + r.quantitySold, 0)
 }
 
-export function rankBrunchFood() {
-  return [...brunchFoodRows()].sort((a, b) => b.quantitySold - a.quantitySold)
+export function rankBrunchFood(rows: BrunchRow[] = []) {
+  return [...brunchFoodRows(rows)].sort((a, b) => b.quantitySold - a.quantitySold)
 }
 
 /**
@@ -66,7 +63,7 @@ export function rankBrunchFood() {
  * - include rows from brunch report where division is Wet
  * - ignore subtotal/blank rows (already removed at parse stage)
  */
-export function rankBrunchDrinks() {
+export function rankBrunchDrinks(rows: BrunchRow[] = []) {
   return [...rows]
     .filter((r) => r.division === 'Wet')
     .sort((a, b) => b.quantitySold - a.quantitySold)
@@ -77,18 +74,18 @@ export function isBrunchJug(row: BrunchRow): boolean {
   return /\bjug\b/i.test(row.productName)
 }
 
-export function brunchDrinkUnits(): number {
-  return rankBrunchDrinks().reduce((s, r) => {
+export function brunchDrinkUnits(rows: BrunchRow[] = []): number {
+  return rankBrunchDrinks(rows).reduce((s, r) => {
     const perSale = isBrunchJug(r) ? 4 : 1
     return s + r.quantitySold * perSale
   }, 0)
 }
 
 /** overall drinks total ÷ people booked (jugs = 4 drinks each). */
-export function brunchAvgDrinksPerPerson(): number | null {
-  const people = brunchPeopleBooked()
+export function brunchAvgDrinksPerPerson(rows: BrunchRow[] = []): number | null {
+  const people = brunchPeopleBooked(rows)
   if (!people) return null
-  return brunchDrinkUnits() / people
+  return brunchDrinkUnits(rows) / people
 }
 
 export type BrunchRevenueBreakdown = {
@@ -106,6 +103,7 @@ export type BrunchRevenueBreakdown = {
 export function brunchRevenueBreakdown(
   weekProducts: Product[],
   exampleCocktails: Product[] = [],
+  brunchRows: BrunchRow[] = [],
 ): BrunchRevenueBreakdown {
   const pools = [...weekProducts, ...exampleCocktails]
   let foodNet = 0
@@ -113,12 +111,12 @@ export function brunchRevenueBreakdown(
   let foodQty = 0
   let wetQty = 0
 
-  for (const row of brunchFoodRows()) {
+  for (const row of brunchFoodRows(brunchRows)) {
     foodQty += row.quantitySold
     const unit = lookupUnitNet(row.productName, pools)
     if (unit != null) foodNet += unit * row.quantitySold
   }
-  for (const row of rankBrunchDrinks()) {
+  for (const row of rankBrunchDrinks(brunchRows)) {
     wetQty += row.quantitySold
     const unit = lookupUnitNet(row.productName, pools)
     if (unit != null) wetNet += unit * row.quantitySold

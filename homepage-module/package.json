@@ -1,0 +1,19 @@
+{
+  "name": "luna-springs-sales-homepage-module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Drop-in /sales handler for the Operations reports homepage",
+  "main": "index.cjs",
+  "exports": {
+    ".": "./index.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "pg": "^8.0.0"
+  },
+  "optionalDependencies": {
+    "@electric-sql/pglite": "^0.3.14"
+  }
+}

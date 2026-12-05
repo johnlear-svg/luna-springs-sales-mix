@@ -1,8 +1,14 @@
 import type { HourlyAreaBlock, HourlySalesReport } from '../types'
-import template from '../data/hourly-template.json'
 
+/** Empty hourly shell when no file has been uploaded. */
 export function defaultHourlyTemplate(): HourlySalesReport {
-  return structuredClone(template as HourlySalesReport)
+  return {
+    measure: 'Net Sales',
+    isTemplate: true,
+    note: 'Upload an hourly sales export to populate this table.',
+    hours: [],
+    areas: [],
+  }
 }
 
 export function ensureHourlySales(report?: HourlySalesReport | null): HourlySalesReport {
@@ -38,7 +44,8 @@ export function grandTotal(report: HourlySalesReport): number[] {
 export function formatHourlyCell(n: number): string {
   if (!n) return ''
   return new Intl.NumberFormat('en-GB', {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
+    style: 'currency',
+    currency: 'GBP',
+    maximumFractionDigits: 0,
   }).format(n)
 }

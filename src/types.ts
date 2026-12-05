@@ -110,9 +110,20 @@ export type StoredEvent = {
   exampleCocktails?: Product[]
   /** Optional brunch KPIs for this week (people / avg drinks / total revenue). */
   brunchMetrics?: BrunchWeekMetrics
+  /** Parsed brunch export rows for this week (empty when not uploaded). */
+  brunchRows?: Array<{
+    division: string
+    category: string
+    subCategory: string
+    productName: string
+    portion: string
+    quantitySold: number
+  }>
   sourceFiles?: {
     productSales?: string
     hourly?: string
+    brunch?: string
+    cocktails?: string
   }
 }
 

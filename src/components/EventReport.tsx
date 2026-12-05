@@ -39,6 +39,7 @@ type Props = {
   data: SalesDataset
   hourlySales?: HourlySalesReport | null
   exampleCocktails?: Product[]
+  brunchRows?: import('../lib/brunch').BrunchRow[]
   allWeeks: StoredEvent[]
   currentWeekId: string
 }
@@ -47,6 +48,7 @@ export function EventReport({
   data,
   hourlySales,
   exampleCocktails = [],
+  brunchRows = [],
   allWeeks,
   currentWeekId,
 }: Props) {
@@ -93,14 +95,14 @@ export function EventReport({
     () => [...data.categories].sort((a, b) => b.netValueOfSales - a.netValueOfSales),
     [data],
   )
-  const brunchBooked = useMemo(() => brunchPeopleBooked(), [])
-  const brunchAvgDrink = useMemo(() => brunchAvgDrinksPerPerson(), [])
+  const brunchBooked = useMemo(() => brunchPeopleBooked(brunchRows), [brunchRows])
+  const brunchAvgDrink = useMemo(() => brunchAvgDrinksPerPerson(brunchRows), [brunchRows])
   const brunchRev = useMemo(
-    () => brunchRevenueBreakdown(data.products, exampleCocktails),
-    [data.products, exampleCocktails],
+    () => brunchRevenueBreakdown(data.products, exampleCocktails, brunchRows),
+    [data.products, exampleCocktails, brunchRows],
   )
-  const brunchFood = useMemo(() => rankBrunchFood(), [])
-  const brunchDrinks = useMemo(() => rankBrunchDrinks(), [])
+  const brunchFood = useMemo(() => rankBrunchFood(brunchRows), [brunchRows])
+  const brunchDrinks = useMemo(() => rankBrunchDrinks(brunchRows), [brunchRows])
   const spiritsPctOfWet = useMemo(
     () => (wet.net ? doublesReport.spiritsNet / wet.net : 0),
     [doublesReport.spiritsNet, wet.net],

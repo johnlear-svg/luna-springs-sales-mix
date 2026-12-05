@@ -2,7 +2,9 @@ import { useMemo, useState } from 'react'
 import type { StoredEvent } from './types'
 import { EventReport } from './components/EventReport'
 import { formatEventDate } from './lib/analytics'
+import type { BrunchRow } from './lib/brunch'
 import { getActiveEventId, loadEvents, setActiveEventId } from './lib/store'
+import seedBrunch from './data/brunch-sales-mix.json'
 
 function readInitial() {
   if (typeof window === 'undefined') {
@@ -98,6 +100,7 @@ function App() {
           data={active.dataset}
           hourlySales={active.hourlySales}
           exampleCocktails={active.exampleCocktails ?? []}
+          brunchRows={(active.brunchRows as BrunchRow[] | undefined) ?? (seedBrunch as BrunchRow[])}
           allWeeks={events}
           currentWeekId={active.id}
         />
