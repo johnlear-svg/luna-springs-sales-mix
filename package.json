@@ -7,9 +7,14 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:module": "vite build --config homepage-module/ui/vite.config.ts && node homepage-module/scripts/migrate.cjs",
+    "dev:module": "node homepage-module/dev-server.cjs",
+    "migrate:module": "node homepage-module/scripts/migrate.cjs"
   },
   "dependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "pg": "^8.16.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "xlsx": "^0.18.5"

@@ -22,7 +22,7 @@ export function HourlySalesTable({ report }: Props) {
       <div className="hourly-meta">
         <div>
           <span className="hourly-measure">Measure: {report.measure}</span>
-          {report.isTemplate && <span className="hourly-badge">Sample template</span>}
+          {report.isTemplate && <span className="hourly-badge">Awaiting upload</span>}
         </div>
         {report.note ? <p className="hourly-note">{report.note}</p> : null}
       </div>

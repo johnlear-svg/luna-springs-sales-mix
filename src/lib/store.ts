@@ -1,23 +1,16 @@
-import type { HourlySalesReport, SalesDataset, StoredEvent } from '../types'
+import type { Product, SalesDataset, StoredEvent } from '../types'
 import seed from '../data/sales.json'
 import juneWeeks from '../data/june-week-events.json'
 import cocktails from '../data/cocktails.json'
+import type { NewEventInput } from './createWeek'
 import { defaultHourlyTemplate, ensureHourlySales } from './hourly'
-import type { Product } from '../types'
+
+export type { NewEventInput }
+export { createEventFromUploads } from './createWeek'
 
 /** Bump when seed shape / week set changes so browsers re-import. */
 const STORAGE_KEY = 'nightcap-sales-mix-weeks-v9-public-safe'
 const ACTIVE_KEY = 'nightcap-sales-mix-active-v9-public-safe'
-
-export type NewEventInput = {
-  name: string
-  date: string
-  weather: string
-  attendees?: number | null
-  dataset: SalesDataset
-  hourlySales?: HourlySalesReport | null
-  sourceFiles?: StoredEvent['sourceFiles']
-}
 
 function cloneSeed(): SalesDataset {
   return structuredClone(seed as SalesDataset)
@@ -172,27 +165,3 @@ export function stubAutoIngestWeekFromDate(_isoDate: string): never {
   throw new Error('Auto-ingest not implemented yet — stub only')
 }
 
-export function createEventFromUploads(input: NewEventInput): StoredEvent {
-  const id = `week-${Date.now().toString(36)}`
-  const dataset = structuredClone(input.dataset)
-  dataset.event = {
-    ...dataset.event,
-    eventId: id,
-    eventName: input.name,
-    eventDate: input.date,
-    weather: input.weather,
-    dateSelection: dataset.event.dateSelection || input.date,
-  }
-  return {
-    id,
-    name: input.name,
-    date: input.date,
-    weather: input.weather,
-    attendees: normalizeAttendees(input.attendees),
-    savedAt: new Date().toISOString(),
-    dataset,
-    hourlySales: ensureHourlySales(input.hourlySales),
-    exampleCocktails: exampleCocktails(),
-    sourceFiles: input.sourceFiles,
-  }
-}
