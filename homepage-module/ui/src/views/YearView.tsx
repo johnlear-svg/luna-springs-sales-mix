@@ -200,8 +200,9 @@ export function YearView() {
         <section className="panel empty-state" role="status">
           <h2>Upload your sheets</h2>
           <p>
-            The year comparison (doubles target calculator, staff incentive calculator, BuzzBallz in
-            cocktails, and brunch) appears once both {YEARS.join(' and ')} Product Mix CSVs are saved.
+            The year comparison (doubles target calculator, staff incentive calculator, BuzzBallz and
+            Hooch in cocktails, and brunch) appears once both {YEARS.join(' and ')} Product Mix CSVs
+            are saved.
             {missingYears.length ? ` Still needed: ${missingYears.join(', ')}.` : ''}
           </p>
         </section>

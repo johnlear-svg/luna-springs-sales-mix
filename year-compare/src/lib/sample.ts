@@ -62,6 +62,7 @@ const CATALOGUE: Def[] = [
   simple('Sample Fizz Cocktail', 'Wet', 'Cocktails', 'Cocktail List', 2200, 8.1),
   simple('Sample Spritz', 'Wet', 'Cocktails', 'Cocktail List', 1900, 7.6),
   simple('Sample BuzzBallz', 'Wet', 'Beer/Cider', 'Beer/Cider Packaged', 4200, 3.4),
+  simple('Sample Hooch Blue', 'Wet', 'Beer/Cider', 'Beer/Cider Packaged', 3800, 3.5),
   simple('Sample Brunch Strips', 'Food', 'Food Dishes', 'Food Brunch', 2400, 8.1),
   simple('Sample Brunch Box', 'Food', 'Food Dishes', 'Food Brunch', 1500, 9.4),
   simple('Sample Brunch Platter', 'Food', 'Food Dishes', 'Food Brunch', 1100, 8.6),
