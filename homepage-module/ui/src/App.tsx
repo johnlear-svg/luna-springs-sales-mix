@@ -31,7 +31,7 @@ export default function App() {
         <div className="top-bar">
           <div className="chrome-left">
             <a className="back-home" href="/">
-              ← All reports
+              ← Home
             </a>
             <div className="pill">{title}</div>
           </div>
@@ -44,6 +44,11 @@ export default function App() {
             >
               Print / PDF
             </button>
+            <form method="post" action="/logout" className="logout-form">
+              <button type="submit" className="btn btn-ghost btn-sm">
+                Log out
+              </button>
+            </form>
           </div>
         </div>
         <nav className="module-tabs no-print" aria-label="Report views">

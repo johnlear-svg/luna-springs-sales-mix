@@ -236,8 +236,8 @@ export function YearReport({ metrics, period }: Props) {
           <RankCard title={`By volume · ${Y2}`} share={`${formatPct(m2.volShare.volumeShare)} of units`} items={m2.topVol} mode="volume" />
           <RankCard title={`By net revenue · ${Y1}`} share={`${formatPct(m1.revShare.netShare)} of net`} items={m1.topRev} mode="net" />
           <RankCard title={`By net revenue · ${Y2}`} share={`${formatPct(m2.revShare.netShare)} of net`} items={m2.topRev} mode="net" />
-          <RankCard title={`Food top sellers · ${Y1}`} share="By volume" items={m1.topFood} mode="volume" />
-          <RankCard title={`Food top sellers · ${Y2}`} share="By volume" items={m2.topFood} mode="volume" />
+          <RankCard title={`Food top sellers · ${Y1}`} share="By volume · excl. brunch" items={m1.topFood} mode="volume" />
+          <RankCard title={`Food top sellers · ${Y2}`} share="By volume · excl. brunch" items={m2.topFood} mode="volume" />
         </div>
 
         <article className="panel rank-card wet-category-trends cmp-wet">

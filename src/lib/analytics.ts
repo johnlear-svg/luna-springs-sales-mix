@@ -145,10 +145,12 @@ export function topByRevenue(data: SalesDataset, n = 15): RankedProduct[] {
 }
 
 export function topFood(data: SalesDataset, n = 15, by: 'volume' | 'net' = 'volume'): RankedProduct[] {
+  // Food Brunch lines belong in the brunch section only — keep them out of food top sellers.
   const food = data.products.filter(
     (p) =>
       hasNetSales(p) &&
-      (p.division === 'Food' || p.category === 'Food Dishes' || p.category.toLowerCase().includes('food')),
+      (p.division === 'Food' || p.category === 'Food Dishes' || p.category.toLowerCase().includes('food')) &&
+      p.subCategory.toLowerCase() !== 'food brunch',
   )
   const sorted = [...food]
     .sort((a, b) => (by === 'net' ? b.netValueOfSales - a.netValueOfSales : b.quantitySold - a.quantitySold))
